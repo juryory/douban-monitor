@@ -18970,5 +18970,127 @@
         "vote_average": 8.0
       }
     ]
+  },
+  "35575567": {
+    "tmdb_id": 693134,
+    "tmdb_type": "movie",
+    "original_title": "Dune: Part Two",
+    "overview": "改编自弗兰克·赫伯特的科幻小说《沙丘》。保罗·厄崔迪与契妮及弗雷曼人结盟，踏上向摧毁其家族的阴谋者复仇之路。面对挚爱与已知宇宙命运之间的抉择，他必须努力阻止自己预见的可怕未来。",
+    "genres": [
+      "科幻",
+      "冒险"
+    ],
+    "runtime": 166,
+    "release_date": "2024-02-27",
+    "backdrop_path": "/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
+    "poster_path": "/aYKyogZGZmrdn5QdEzPvViBkkVZ.jpg",
+    "countries": [
+      "United States"
+    ],
+    "director": "丹尼斯·维伦纽瓦",
+    "cast": [
+      {
+        "name": "提莫西·查拉梅",
+        "character": "Paul Atreides",
+        "profile_path": "/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+      },
+      {
+        "name": "赞达亚·科尔曼",
+        "character": "Chani",
+        "profile_path": "/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+      },
+      {
+        "name": "丽贝卡·弗格森",
+        "character": "Jessica",
+        "profile_path": "/lJloTOheuQSirSLXNA3JHsrMNfH.jpg"
+      },
+      {
+        "name": "哈维尔·巴登",
+        "character": "Stilgar",
+        "profile_path": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg"
+      },
+      {
+        "name": "乔什·布洛林",
+        "character": "Gurney Halleck",
+        "profile_path": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "name": "奥斯汀·巴特勒",
+        "character": "Feyd-Rautha",
+        "profile_path": "/atdAs4pFGjUQ4m2W8kJYly7N6cC.jpg"
+      },
+      {
+        "name": "弗洛伦丝·皮尤",
+        "character": "Princess Irulan",
+        "profile_path": "/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg"
+      },
+      {
+        "name": "戴夫·巴蒂斯塔",
+        "character": "Beast Rabban",
+        "profile_path": "/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+      }
+    ],
+    "stills": [
+      "/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
+      "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg",
+      "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+      "/uUVQCwBsWdQDMssXv1TRvYKnXgS.jpg",
+      "/rRBD8ORo9y34tYkAQJVbn4Ml6tu.jpg",
+      "/wauiyiVXpdvTvt2CzdSWbYlbaE3.jpg",
+      "/o869RihWTdTyBcEZBjz0izvEsVf.jpg",
+      "/87IVlclAfWL6mdicU1DDuxdwXwe.jpg",
+      "/lDrlJzuLdg2bKcvek4ZpmN3Lo47.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 19336,
+        "title": "地球攻击命令 哥斯拉对盖刚",
+        "poster_path": "/qlrT24kx6GnuzKq3MX4PohhN52E.jpg",
+        "vote_average": 6.383
+      },
+      {
+        "tmdb_id": 665875,
+        "title": "After Man",
+        "poster_path": "/9YZIQD7m8sPI3ZjbGAb1ajaeFUt.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 19380,
+        "title": "血溅黄沙",
+        "poster_path": "/jeOkfby3MMawUbZqBj7el4UePno.jpg",
+        "vote_average": 5.888
+      },
+      {
+        "tmdb_id": 1455812,
+        "title": "PYXIS",
+        "poster_path": "/otxnLPGLB3rSDDbD53BcxNRNjXC.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 665251,
+        "title": "副本：义体置换",
+        "poster_path": "/eKPhgb9GUzA1h0qxH817A1KOfht.jpg",
+        "vote_average": 6.539
+      },
+      {
+        "tmdb_id": 18998,
+        "title": "变形黑侠2：狂魔再现",
+        "poster_path": "/kEQ6FWjvDnIl6sK88LCDcTwwjWr.jpg",
+        "vote_average": 5.6
+      },
+      {
+        "tmdb_id": 19002,
+        "title": "变形黑侠3：终极一击",
+        "poster_path": "/hURMKPp4FRlmbafRlo2iejquT0o.jpg",
+        "vote_average": 5.219
+      },
+      {
+        "tmdb_id": 19004,
+        "title": "小脚板走天涯3",
+        "poster_path": "/abcJUBDHi6hxibSgm2bxYK1wAZK.jpg",
+        "vote_average": 6.164
+      }
+    ]
   }
 }
