@@ -19092,5 +19092,129 @@
         "vote_average": 6.164
       }
     ]
+  },
+  "1302827": {
+    "tmdb_id": 644,
+    "tmdb_type": "movie",
+    "original_title": "A.I. Artificial Intelligence",
+    "overview": "21世纪中期，由于气候变暖，南北两极冰盖的融化，地球上很多城市都被淹没在了一片汪洋之中。此时，人类的科学技术已经达到了相当高的水平，人工智能机器人就是人类发明出来的用以应对恶劣自然环境的科技手段之一。先进的人工智能机器人不但拥有可以乱真的人类外表，而且还能像人类一样感知自己的存在。大卫（海利·乔·奥斯蒙特 饰）就是这样一个有思想、有感情的小孩机器人，他被一对人类父母莫妮卡和亨利所收养，但他始终不是真人。由于种种原因，莫妮卡还是将大卫留在郊外（为了使大卫不被销毁），所以他一直渴望着自己终有一天不再仅仅是个机器人。抱着对这个愿望的执着，大卫踏上了漫长的寻找蓝仙女的旅程，途中遇到了被追杀的善良的机器人乔（裘德·洛 饰）。谁也不知道他们能否完成自己的心愿成为真正的人，得到真正的爱。",
+    "genres": [
+      "剧情",
+      "科幻",
+      "冒险"
+    ],
+    "runtime": 146,
+    "release_date": "2001-06-29",
+    "backdrop_path": "/n7p6UTAZtkeoHkwCO42BEQaMFJY.jpg",
+    "poster_path": "/9eUGYEw8OgJHSP3gwEAMTi0Y8Co.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "director": "史蒂文·斯皮尔伯格",
+    "cast": [
+      {
+        "name": "海利·乔·奥斯蒙",
+        "character": "David",
+        "profile_path": "/2rnMTQB9Q3vLtmRyyUaenVwSgfY.jpg"
+      },
+      {
+        "name": "裘德·洛",
+        "character": "Gigolo Joe",
+        "profile_path": "/6UadpSbfC39WMChAcdnNunzwDxv.jpg"
+      },
+      {
+        "name": "弗朗西斯·安·奥康纳",
+        "character": "Monica Swinton",
+        "profile_path": "/tWGMS7DciV43tlxA6UEc2UqxrhL.jpg"
+      },
+      {
+        "name": "山姆·罗巴兹",
+        "character": "Henry Swinton",
+        "profile_path": "/AqYRpRgNqQopOU5YGfSFVSuIyl9.jpg"
+      },
+      {
+        "name": "杰克·托马斯",
+        "character": "Martin Swinton",
+        "profile_path": "/rM0IbCQcaCJe37YDu44uIhv6xJX.jpg"
+      },
+      {
+        "name": "威廉·赫特",
+        "character": "Professor Hobby",
+        "profile_path": "/j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ.jpg"
+      },
+      {
+        "name": "肯·兰格",
+        "character": "Syatyoo-Sama",
+        "profile_path": "/hpatUP6u74gkpDRmn9voNY9V43O.jpg"
+      },
+      {
+        "name": "克拉克·格雷格",
+        "character": "Supernerd",
+        "profile_path": "/7t2uHG5m4CN2lyYnGfZO54Hn3O0.jpg"
+      }
+    ],
+    "stills": [
+      "/n7p6UTAZtkeoHkwCO42BEQaMFJY.jpg",
+      "/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+      "/jP8G8ZuenT0O5nTFGivAwJG5tge.jpg",
+      "/tzv6ZsYXoEuL5MH2lNvf5SW4bsI.jpg",
+      "/rGSNs74r1c9XEBYnWByaHXVCKFa.jpg",
+      "/m9bUv2Gum3RxNYWzc0ExUqVoFc7.jpg",
+      "/30j3GU7qUm3BYRNVWBmRHxZ0g78.jpg",
+      "/46M3OXvntJJ5c45IFvV6Jxm1oGu.jpg",
+      "/bnSMXY1GA3k7yty28YzT2sSqvv4.jpg",
+      "/oQvdAZ6MqgqQq0giJOtabT4QmvT.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 19337,
+        "title": "日本黑社会",
+        "poster_path": "/1NMsYztqpiDN4cCMPwET1KOdMeo.jpg",
+        "vote_average": 6.4
+      },
+      {
+        "tmdb_id": 19384,
+        "title": "黑天使",
+        "poster_path": "/zwsesgAluQKDmdAA2nhlEc4FhFd.jpg",
+        "vote_average": 6.153
+      },
+      {
+        "tmdb_id": 285783,
+        "title": "云中行走",
+        "poster_path": "/7cjNZY6GiDQvkKrvcUToE6a3E8T.jpg",
+        "vote_average": 7.0
+      },
+      {
+        "tmdb_id": 285020,
+        "title": "又是圣诞",
+        "poster_path": "/47cZzv0j1YqwdyT9XGOuVyd0gbb.jpg",
+        "vote_average": 6.2
+      },
+      {
+        "tmdb_id": 285024,
+        "title": "天知道",
+        "poster_path": "/4oyWMOWJ6trsRuyzn5cHPv50zVH.jpg",
+        "vote_average": 6.435
+      },
+      {
+        "tmdb_id": 285025,
+        "title": "前往并离开",
+        "poster_path": "/1Q5lEK3QJ6EyRCMJWArHweMtBs3.jpg",
+        "vote_average": 7.254
+      },
+      {
+        "tmdb_id": 1652393,
+        "title": "Looping",
+        "poster_path": "/1T252EaC7FXYQmwdEzz30Vjf9jP.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 18775,
+        "title": "魔种",
+        "poster_path": "/8rAbL1cI5TYB1RmXsPPHnLwnDsi.jpg",
+        "vote_average": 5.917
+      }
+    ]
   }
 }
