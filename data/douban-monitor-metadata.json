@@ -19339,5 +19339,252 @@
         "vote_average": 7.344
       }
     ]
+  },
+  "1851857": {
+    "tmdb_id": 155,
+    "tmdb_type": "movie",
+    "original_title": "The Dark Knight",
+    "overview": "蝙蝠侠在吉姆·戈登警官和检察官哈维·登特的协助下，致力于彻底铲除哥谭市的犯罪组织。然而，三人的合作很快遭到犯罪天才小丑的破坏。小丑将哥谭市拖入混乱，迫使蝙蝠侠游走于英雄与私刑者的界限之间。",
+    "genres": [
+      "动作",
+      "惊悚",
+      "犯罪"
+    ],
+    "runtime": 152,
+    "release_date": "2008-07-16",
+    "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+    "poster_path": "/qYB7QqwT1NtTW9aCwtopGy80rmA.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "director": "克里斯托弗·诺兰",
+    "cast": [
+      {
+        "name": "克里斯蒂安·贝尔",
+        "character": "Bruce Wayne",
+        "profile_path": "/7Pxez9J8fuPd2Mn9kex13YALrCQ.jpg"
+      },
+      {
+        "name": "希斯·莱杰",
+        "character": "Joker",
+        "profile_path": "/p2z2bURSg7nuMsN9P2s61e2RvNz.jpg"
+      },
+      {
+        "name": "艾伦·艾克哈特",
+        "character": "Harvey Dent",
+        "profile_path": "/5EFQvRHlpP1Iaw2e6vjOaBny6DV.jpg"
+      },
+      {
+        "name": "迈克尔·凯恩",
+        "character": "Alfred",
+        "profile_path": "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+      },
+      {
+        "name": "玛吉·吉伦哈尔",
+        "character": "Rachel",
+        "profile_path": "/vsfkWdYWmA9CpzMHTJzrFxlDnEZ.jpg"
+      },
+      {
+        "name": "加里·奥德曼",
+        "character": "Gordon",
+        "profile_path": "/yhaSM5habNNI1Tf4ALRwRk3VvSZ.jpg"
+      },
+      {
+        "name": "摩根·弗里曼",
+        "character": "Lucius Fox",
+        "profile_path": "/jPsLqiYGSofU4s6BjrxnefMfabb.jpg"
+      },
+      {
+        "name": "莫妮克·加布里埃拉·库尔内",
+        "character": "Ramirez",
+        "profile_path": "/lJgLQs7cfM49m8VzVviwxIByz76.jpg"
+      }
+    ],
+    "stills": [
+      "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+      "/dqK9Hag1054tghRQSqLSfrkvQnA.jpg",
+      "/6SfX1p5G4EEEDnEulFJeSxgbtSV.jpg",
+      "/x5f2uTfw0Pqc5QI4ch5AHICee2o.jpg",
+      "/nMKdUUepR0i5zn0y1T4CsSB5chy.jpg",
+      "/6fA9nie4ROlkyZAUlgKNjGNCbHG.jpg",
+      "/pbEkjhdfP7yuDcMB78YEZwgD4IN.jpg",
+      "/oOv2oUXcAaNXakRqUPxYq5lJURz.jpg",
+      "/plDp52MirFHc2PMJRMNWoG0kfr3.jpg",
+      "/enNubozHn9pXi0ycTVYUWfpHZm.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 11,
+        "title": "星球大战4：新希望",
+        "poster_path": "/19RHmczYAPsvYw4OlLf0ZiV1IJM.jpg",
+        "vote_average": 8.207
+      },
+      {
+        "tmdb_id": 18,
+        "title": "第五元素",
+        "poster_path": "/3OCo3KSH0KcQtfRcKhNXpHDYRYV.jpg",
+        "vote_average": 7.596
+      },
+      {
+        "tmdb_id": 1047020,
+        "title": "惊魂加油站",
+        "poster_path": "/u6ae2MMh8PpSamO3cIttLM5B18v.jpg",
+        "vote_average": 6.893
+      },
+      {
+        "tmdb_id": 2636,
+        "title": "炮弹专家",
+        "poster_path": "/9CVAjtkSaFs9FyddGfThj11ZuQq.jpg",
+        "vote_average": 5.995
+      },
+      {
+        "tmdb_id": 2652,
+        "title": "水果硬糖",
+        "poster_path": "/uHTmlcivbPeclEdmtuQg3zOQWPS.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "tmdb_id": 2661,
+        "title": "蝙蝠侠",
+        "poster_path": "/4gMNEZOor7mLHWzlmODi7CUkFm1.jpg",
+        "vote_average": 6.379
+      },
+      {
+        "tmdb_id": 1239511,
+        "title": "幸运的巴斯卡",
+        "poster_path": "/a47JQFl9L7VDa79tEvnTOJe0rPa.jpg",
+        "vote_average": 7.6
+      },
+      {
+        "tmdb_id": 2789,
+        "title": "星际传奇2",
+        "poster_path": "/bzWcAhkhVYvOZTXZJNDkmqBOH6X.jpg",
+        "vote_average": 6.566
+      }
+    ]
+  },
+  "6879185": {
+    "tmdb_id": 76203,
+    "tmdb_type": "movie",
+    "original_title": "12 Years a Slave",
+    "overview": "本片改编自一个关于生存与自由的惊人真实故事。内战前的美国，来自纽约州北部的自由黑人所罗门·诺瑟普遭绑架并被贩卖为奴。在暴戾奴隶主具象化的残酷折磨与偶然降临的善意之间，所罗门不仅为生存挣扎，更为捍卫尊严而抗争。在长达十二载永难忘怀的苦难历程中，一次与加拿大废奴主义者的际遇，将永远改变他的命运。[20世纪福克斯探照灯影业]",
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "runtime": 134,
+    "release_date": "2013-10-18",
+    "backdrop_path": "/4Bb1kMIfrT2tYRZ9M6Jhqy6gkeF.jpg",
+    "poster_path": "/fNKD8omjsdybR0HKkb2q9L1rA8G.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "director": "史蒂夫·麦奎因",
+    "cast": [
+      {
+        "name": "切瓦特·埃加福",
+        "character": "Solomon Northup",
+        "profile_path": "/kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg"
+      },
+      {
+        "name": "迈克尔·法斯宾德",
+        "character": "Edwin Epps",
+        "profile_path": "/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg"
+      },
+      {
+        "name": "露皮塔·尼永奥",
+        "character": "Patsey",
+        "profile_path": "/y40Wu1T742kynOqtwXASc5Qgm49.jpg"
+      },
+      {
+        "name": "本尼迪克特·康伯巴奇",
+        "character": "William Ford",
+        "profile_path": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+      },
+      {
+        "name": "保罗·达诺",
+        "character": "John Tibeats",
+        "profile_path": "/hGWZBC5dNrQJkcJ0JuhGp07eG6n.jpg"
+      },
+      {
+        "name": "莎拉·保罗森",
+        "character": "Mary Epps",
+        "profile_path": "/tJnhBV516yrekR3hTDUw15UMbxS.jpg"
+      },
+      {
+        "name": "阿德佩罗·奥杜耶",
+        "character": "Eliza",
+        "profile_path": "/w9axk9dSTVpZPnoDH08iClklmF4.jpg"
+      },
+      {
+        "name": "斯科特·麦克纳里",
+        "character": "Brown",
+        "profile_path": "/oP2LJEqupxVZ2XdEW1lN5Q5LF3M.jpg"
+      }
+    ],
+    "stills": [
+      "/4Bb1kMIfrT2tYRZ9M6Jhqy6gkeF.jpg",
+      "/umUyVxJ4HeNebLMAcScdhF0QB3h.jpg",
+      "/mH2PPlpe4aX3ACLEuzvMY9IUBAp.jpg",
+      "/sTy1s98D1qOPk3v4wF8jCaOle3c.jpg",
+      "/io6uGJEJclbbSoesCBigsGAAdLD.jpg",
+      "/iJDofGhGiY2Z2MIOazChrPhQmUB.jpg",
+      "/kEdo0hbuguo7OvLBT8omQRJDW7V.jpg",
+      "/tp9DhvCSgmLzI4d5rMmtGJRRtqL.jpg",
+      "/qE6IEFHi92W4CdFXPYQnsJcq6dR.jpg",
+      "/Ac9c2PBOuIgGCX5npZUYuLxJRlF.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 276920,
+        "title": "حدوته من صاج",
+        "poster_path": "/3N9yXFa4Nk0mycNF73h2tfDE4S7.jpg",
+        "vote_average": 6.5
+      },
+      {
+        "tmdb_id": 10544,
+        "title": "凯利党",
+        "poster_path": "/xmGQsMbXKELzD4n78uMoCsgJPi4.jpg",
+        "vote_average": 6.0
+      },
+      {
+        "tmdb_id": 10655,
+        "title": "葛底斯堡",
+        "poster_path": "/k0XKdT3QbycMB8f2H7CEZVx2t4m.jpg",
+        "vote_average": 7.004
+      },
+      {
+        "tmdb_id": 10660,
+        "title": "倾城佳话",
+        "poster_path": "/hkNy5RoaNQoBYOVf0UQZflY1Agl.jpg",
+        "vote_average": 6.754
+      },
+      {
+        "tmdb_id": 10629,
+        "title": "毒家新闻",
+        "poster_path": "/1aJYz1YjcZggKsTJhCcYJ3adtcm.jpg",
+        "vote_average": 6.656
+      },
+      {
+        "tmdb_id": 10633,
+        "title": "炎热的夜晚",
+        "poster_path": "/qFpfALhprXmOAbA5upTNupZw8rq.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "tmdb_id": 10637,
+        "title": "光辉岁月",
+        "poster_path": "/825ohvC4wZ3gCuncCaqkWeQnK8h.jpg",
+        "vote_average": 7.67
+      },
+      {
+        "tmdb_id": 10678,
+        "title": "爱到房倒屋塌",
+        "poster_path": "/jic0ULHTcqQQaCSIEw6SAhHhIPA.jpg",
+        "vote_average": 5.948
+      }
+    ]
   }
 }
