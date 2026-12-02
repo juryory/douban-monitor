@@ -19586,5 +19586,89 @@
         "vote_average": 5.948
       }
     ]
+  },
+  "38422419": {
+    "tmdb_id": 335981,
+    "tmdb_type": "tv",
+    "original_title": "Cunk on Cinema",
+    "overview": "戴安·摩根将再次饰演菲洛梅娜·孔克，出演查理·布鲁克打造的全新系列。这将是孔克迄今为止最“光鲜亮丽”的一次亮相。她将追溯电影的发展史，从摄影机的发明、20 世纪 60 年代的新潮电影人，到 CGI 技术的出现，以及 AI 的未来发展。孔克将坐在凹凸不平的座椅上，吃着不新鲜的爆米花，试图揭开这一切的神秘面纱，并自问：电影究竟从何而来？为什么会出现？它想要什么？又为什么不能告诉我们？",
+    "genres": [
+      "喜剧",
+      "纪录"
+    ],
+    "runtime": null,
+    "release_date": "2026-11-12",
+    "backdrop_path": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
+    "poster_path": "/ibIQM9AsDrOqSUSLdPDiSU5ah96.jpg",
+    "countries": [
+      "GB"
+    ],
+    "director": "查尔顿·布鲁克",
+    "cast": [
+      {
+        "name": "黛安·摩根",
+        "character": "Philomena Cunk",
+        "profile_path": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg"
+      }
+    ],
+    "stills": [
+      "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
+      "/zvNdXfaSkVEom5N6E26g4BYY7u9.jpg",
+      "/uYA0Nev3mn8diDmAeYlGPyRMz6D.jpg",
+      "/rXjGp9owkyXI7ywU6xOY0fywTQW.jpg",
+      "/YC6FrtGixdxrvub3ECPloVuG6q.jpg",
+      "/euXEM1hucBygh7X6QOEf1gAPuKS.jpg",
+      "/ya18RKebfgkg6rMTZR9NYzGRRgP.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 282252,
+        "title": "滑冰逐梦在哈林",
+        "poster_path": "/fR7Otm1prAt5mXdWYjyXiuSm21e.jpg",
+        "vote_average": 3.8
+      },
+      {
+        "tmdb_id": 282201,
+        "title": "黑鹰坠落：死里逃生",
+        "poster_path": "/K2pPWcpbkcnECZaUcgYVjPFMHL.jpg",
+        "vote_average": 7.439
+      },
+      {
+        "tmdb_id": 29954,
+        "title": "The Man Who Made Husbands Jealous",
+        "poster_path": "/8KuBjqyz7arCdLIl4T4Chw1iDbn.jpg",
+        "vote_average": 3.7
+      },
+      {
+        "tmdb_id": 61255,
+        "title": "冰河巨兽",
+        "poster_path": "/v1R2vN1ZmxFLaqBJFNoJB4phMT6.jpg",
+        "vote_average": 7.286
+      },
+      {
+        "tmdb_id": 282405,
+        "title": "全美缉凶：O·J·辛普森",
+        "poster_path": "/sqee6YBUmFYD3yMoDNM2FnMKNj.jpg",
+        "vote_average": 7.147
+      },
+      {
+        "tmdb_id": 61644,
+        "title": "Люди и манекены",
+        "poster_path": "/8cYHjlb0yQRJMU9sebhxLvzlHYv.jpg",
+        "vote_average": 5.4
+      },
+      {
+        "tmdb_id": 129502,
+        "title": "欢迎来到弗拉奇",
+        "poster_path": "/ztJqyTocc1pylks84ZpiRorC8kr.jpg",
+        "vote_average": 6.1
+      },
+      {
+        "tmdb_id": 887,
+        "title": "太空竞赛",
+        "poster_path": "/54tkCalnQcchkUQ4p59uNcy5oDL.jpg",
+        "vote_average": 7.4
+      }
+    ]
   }
 }
