@@ -19670,5 +19670,124 @@
         "vote_average": 7.4
       }
     ]
+  },
+  "36778103": {
+    "tmdb_id": 1241803,
+    "tmdb_type": "movie",
+    "original_title": "Les Misérables",
+    "overview": "改编自维克多·雨果同名小说。冉·阿让因偷窃面包服刑19年后获释，决心改过自新，以新身份成为受人尊敬的乡绅。他承诺照顾濒死女工芳汀的女儿珂赛特，却始终遭到警探沙威的追捕。在动荡的革命巴黎，冉·阿让为保护珂赛特而踏上救赎之路。",
+    "genres": [
+      "历史",
+      "爱情",
+      "剧情"
+    ],
+    "runtime": 178,
+    "release_date": "2026-10-14",
+    "backdrop_path": "/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+    "poster_path": "/4BXPzuodW6MLFbd8WCUugwGnRFW.jpg",
+    "countries": [
+      "France"
+    ],
+    "director": "Fred Cavayé",
+    "cast": [
+      {
+        "name": "文森特·林顿",
+        "character": "Jean Valjean",
+        "profile_path": "/tjRKMKfsIH7MrqtN7cMPIZubSXa.jpg"
+      },
+      {
+        "name": "塔哈尔·拉希姆",
+        "character": "Inspecteur Javert",
+        "profile_path": "/yG9Oahm683jcka0t5HqW1c82HIZ.jpg"
+      },
+      {
+        "name": "卡米尔·科廷",
+        "character": "Mme Thénardier",
+        "profile_path": "/ArBIA46esEk1qMlSwoVPR1SxPvc.jpg"
+      },
+      {
+        "name": "本杰明·拉维赫尼",
+        "character": "M. Thénardier",
+        "profile_path": "/e0wFxLvNHS0XmdRKpMeIytDFZmO.jpg"
+      },
+      {
+        "name": "诺米·梅兰特",
+        "character": "Fantine",
+        "profile_path": "/l9ECDc9GGIESuKuT5zxIJknAD33.jpg"
+      },
+      {
+        "name": "瓦西里·施奈德",
+        "character": "Marius",
+        "profile_path": "/z2kYjGGgDi0YzMO4OvoWbClgmr4.jpg"
+      },
+      {
+        "name": "梅根·诺瑟姆",
+        "character": "Cosette",
+        "profile_path": "/docdyrz3Jph8jYNH1hWY8659UkF.jpg"
+      },
+      {
+        "name": "Marie Colomb",
+        "character": "Éponine",
+        "profile_path": "/yALH4PtvI9IrgAabjq9OLehW6Bw.jpg"
+      }
+    ],
+    "stills": [
+      "/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+      "/lQQVChBZQoC3iirkn9U9gfFiDHJ.jpg",
+      "/n8rGUyk96OyS80LiEfNYkyyzaFj.jpg",
+      "/xf06i3TzigoXAXhEIbLNAto8svv.jpg",
+      "/dRiF9aLkQjPvjz9VTpOKY9mTEHg.jpg",
+      "/incZQ3l1pFgvmGNOEeHgedqhkET.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 593,
+        "title": "飞向太空",
+        "poster_path": "/xYN3dwytiL3vgcuynzYitIcKmKS.jpg",
+        "vote_average": 7.757
+      },
+      {
+        "tmdb_id": 595,
+        "title": "杀死一只知更鸟",
+        "poster_path": "/mbUce6BYRKMLBvQ7CHDzi9PqlqO.jpg",
+        "vote_average": 7.981
+      },
+      {
+        "tmdb_id": 596,
+        "title": "愤怒的葡萄",
+        "poster_path": "/8gtjmNfbYj09D4SCVI4Cx2x3QYH.jpg",
+        "vote_average": 7.795
+      },
+      {
+        "tmdb_id": 597,
+        "title": "泰坦尼克号",
+        "poster_path": "/lFYUkUPcFXDzZzSfkiCDsvHIJxj.jpg",
+        "vote_average": 7.899
+      },
+      {
+        "tmdb_id": 600,
+        "title": "全金属外壳",
+        "poster_path": "/whs25KgiaatynM2IxRTJ5geTwuT.jpg",
+        "vote_average": 8.119
+      },
+      {
+        "tmdb_id": 613,
+        "title": "帝国的毁灭",
+        "poster_path": "/i8eyi9JPb8HMlKaDqdeAgpBZyNC.jpg",
+        "vote_average": 7.87
+      },
+      {
+        "tmdb_id": 616,
+        "title": "最后的武士",
+        "poster_path": "/66oczdOdUZMhhrZ9cQ8fdsFlDfX.jpg",
+        "vote_average": 7.613
+      },
+      {
+        "tmdb_id": 651,
+        "title": "陆军野战医院",
+        "poster_path": "/on8Q9LhtHYNhmITjUMpgOUkIG8o.jpg",
+        "vote_average": 6.928
+      }
+    ]
   }
 }
