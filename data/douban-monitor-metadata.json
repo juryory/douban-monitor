@@ -19789,5 +19789,127 @@
         "vote_average": 6.928
       }
     ]
+  },
+  "36963105": {
+    "tmdb_id": 1299329,
+    "tmdb_type": "movie",
+    "original_title": "Josephine",
+    "overview": "8岁的约瑟芬在公园目睹了一场残酷的意外事件，这场经历彻底改变了她的童年，恐惧与焦虑从此如影随形。父亲与母亲拼尽全力守护女儿，却束手无策。一道残酷的两难摆在全家面前：想要将施暴者绳之以法，就必须让年幼的她站上法庭 作证。",
+    "genres": [
+      "剧情",
+      "犯罪"
+    ],
+    "runtime": 119,
+    "release_date": "2026-11-19",
+    "backdrop_path": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+    "poster_path": "/alBLQvssdxxhdQaghXVG6EhWRi5.jpg",
+    "countries": [
+      "United States"
+    ],
+    "director": "贝丝·德阿拉霍",
+    "cast": [
+      {
+        "name": "查宁·塔图姆",
+        "character": "Damien",
+        "profile_path": "/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+      },
+      {
+        "name": "嘉玛·陈",
+        "character": "Claire",
+        "profile_path": "/stTKj4iNauhqlVmZ6XAsFsvcMCY.jpg"
+      },
+      {
+        "name": "Mason Reeves",
+        "character": "Josephine",
+        "profile_path": "/aedfytvqPNIAHrxJxpuQii1yE9y.jpg"
+      },
+      {
+        "name": "Philip Ettinger",
+        "character": "Greg",
+        "profile_path": "/eQ0H3jAsyuRtDwI8JbJzMpB29fE.jpg"
+      },
+      {
+        "name": "Syra McCarthy",
+        "character": "Sandra",
+        "profile_path": "/kL8u342IpqCWFCad3oWF28fytyK.jpg"
+      },
+      {
+        "name": "Eleanore Pienta",
+        "character": "Kerry",
+        "profile_path": "/r4V041YmXB7jctgl1c6DPL7PdsC.jpg"
+      },
+      {
+        "name": "达娜·米利肯",
+        "character": "Ms. Hoffman",
+        "profile_path": "/kCyjkofNLRX3DROc6lSqE1e4Hmb.jpg"
+      },
+      {
+        "name": "迈克尔·安杰洛·科维诺",
+        "character": "Francisco Castellanos",
+        "profile_path": "/ec4mvQq61xky55vzGgvEiwUXMpF.jpg"
+      }
+    ],
+    "stills": [
+      "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "/tImjXF38XN8iLyLy4EcPu4EOmoZ.jpg",
+      "/1cOdMpbJBYH8sO8BPXDwMUUyT4a.jpg",
+      "/ugdAllzWVR5b5RFE3xy5tCuXYA4.jpg",
+      "/hAJYfPHPhFHNRzAXTWzsiBuJsIn.jpg",
+      "/sV90wAcvXaJMBQH8JcG6z3YCHjZ.jpg",
+      "/tFBWTZPHhZuQaVMekaA41zAAVV9.jpg",
+      "/AopzHYfYgdbwBGtV614wFjZAwaC.jpg",
+      "/cwuLszlDWG46XH7dgt0YNRDOqMC.jpg",
+      "/wdRO5uJc50d894sUvmhsdHlWlT2.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 38839,
+        "title": "女儿心事父难明",
+        "poster_path": "/9tTYXNpun6kd6AZB454eoROM1bc.jpg",
+        "vote_average": 6.5
+      },
+      {
+        "tmdb_id": 305440,
+        "title": "Pizza Express",
+        "poster_path": "/velyouSFkyJsot2P01IyYcGa2gD.jpg",
+        "vote_average": 8.5
+      },
+      {
+        "tmdb_id": 685411,
+        "title": "不可思议的黑洞",
+        "poster_path": "/p8JiuRrSdg6qXNnJWTqOftTy6D.jpg",
+        "vote_average": 6.519
+      },
+      {
+        "tmdb_id": 305235,
+        "title": "Franziskas Gespür für Männer",
+        "poster_path": "",
+        "vote_average": 5.0
+      },
+      {
+        "tmdb_id": 305239,
+        "title": "Mord in aller Unschuld",
+        "poster_path": "",
+        "vote_average": 6.0
+      },
+      {
+        "tmdb_id": 305246,
+        "title": "Mit einem Schlag",
+        "poster_path": "/ohxYdAuuj5T0EAe1murWJWxxDJG.jpg",
+        "vote_average": 7.0
+      },
+      {
+        "tmdb_id": 305249,
+        "title": "Liebe und andere Gefahren",
+        "poster_path": "",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 497518,
+        "title": "Bir Yudum Mutluluk",
+        "poster_path": "/lVhszOlLL61ztazrMQKEtj3W5Vc.jpg",
+        "vote_average": 4.5
+      }
+    ]
   }
 }
