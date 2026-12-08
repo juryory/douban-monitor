@@ -19911,5 +19911,232 @@
         "vote_average": 4.5
       }
     ]
+  },
+  "1296909": {
+    "tmdb_id": 8290,
+    "tmdb_type": "movie",
+    "original_title": "La Grande Vadrouille",
+    "overview": "二战期间，英国一架飞机在执行轰炸任务中，被德军击中，几名英国士兵被迫跳伞逃生。他们约好在土耳其浴室见面，并用这次行动的代号“鸳鸯茶”作为接头暗号。他们分别降落在法国巴黎德军占领区的不同地点。大胡子中队长雷金纳德被动物园管理员所救。而另外两名士兵，也分别在油漆匠奥古斯德 （布尔维尔 饰）和乐队指挥斯塔尼斯拉斯（路易·德·费内斯 饰）的帮助下掩藏好了。即便德军展开了全城的搜索，油漆匠、指挥和中队长还是在浴室顺利地会面，几经辗转，英国士兵终于接上了头。几个原本并不认识的人，就这样结成了生死同盟，与敌人展开了斗智斗勇的生死游戏。同时，也闹出了不少温情的笑话。他们用微薄的力量对抗严酷德军，险相迭生，滑稽搞笑，为了逃出虎口，共同战斗。",
+    "genres": [
+      "喜剧",
+      "战争"
+    ],
+    "runtime": 132,
+    "release_date": "1966-12-08",
+    "backdrop_path": "/7db8Z5jgPbTErb0bdezzxhI8qg7.jpg",
+    "poster_path": "/49XBrMc1LkoMtkPK1b17Yhb0xh.jpg",
+    "countries": [
+      "France",
+      "United Kingdom"
+    ],
+    "director": "热拉尔·乌里",
+    "cast": [
+      {
+        "name": "布尔维尔",
+        "character": "Augustin Bouvet",
+        "profile_path": "/h9eYqmgnBhRoccnTFKo0Y05dI8b.jpg"
+      },
+      {
+        "name": "路易·德·菲奈斯",
+        "character": "Stanislas Lefort",
+        "profile_path": "/8R8WVggSEKxxT4n2HRKHjxHrIQZ.jpg"
+      },
+      {
+        "name": "特里-托马斯",
+        "character": "Reginald Brook",
+        "profile_path": "/NKPVvPZy9NNYES1fhwuhLquHhI.jpg"
+      },
+      {
+        "name": "克劳迪奥·布鲁克",
+        "character": "Peter Cunningham",
+        "profile_path": "/k0WhSM75jPNlflgvAd928npRfAi.jpg"
+      },
+      {
+        "name": "迈克·马歇尔",
+        "character": "Alan MacIntosh",
+        "profile_path": "/lfQlTpasMJZQaAht6IE21dvAeuv.jpg"
+      },
+      {
+        "name": "玛丽·杜布瓦",
+        "character": "Juliette",
+        "profile_path": "/dBReb1CqLpGmZYG2pHJzxoFgFts.jpg"
+      },
+      {
+        "name": "皮埃尔·贝尔坦",
+        "character": "Juliette's Grandfather",
+        "profile_path": "/q384IH4ZAVYabUd9ynR3NE8Jmkd.jpg"
+      },
+      {
+        "name": "安德丽·帕里西",
+        "character": "Marie-Odile",
+        "profile_path": "/5ogiMX0QQkhf5dioenRY6YHgXUb.jpg"
+      }
+    ],
+    "stills": [
+      "/7db8Z5jgPbTErb0bdezzxhI8qg7.jpg",
+      "/dqOyMrUDEN1uZ4siM4aTKAVA7wr.jpg",
+      "/r8HzTgKkS3fyS5pVXCFRYn482T7.jpg",
+      "/eCyhFdXyxIOTk74oQQiIlBSipfr.jpg",
+      "/bodTQ7K68AopK2uQumsrSVT9g4A.jpg",
+      "/kWWbu2zfI7yOgOc6qC7OHOSx9BS.jpg",
+      "/j3AUevGGyLvx3DPgtEH0gmYT5Ft.jpg",
+      "/5OPuQAWqdIbozQ9VHJnatstXfdz.jpg",
+      "/fhqc6pkLdS0D6JYWNrtJCiNaCiD.jpg",
+      "/dSGSKeImrZQv24Ln01Fw5RQmFlV.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 12614,
+        "title": "雌雄莫辨",
+        "poster_path": "/mCjXcPRM3Rc7gOCGeVrBdPvF2bk.jpg",
+        "vote_average": 7.283
+      },
+      {
+        "tmdb_id": 12900,
+        "title": "阴谋",
+        "poster_path": "/77uU3sPxufJEgK5SmqeJIdHeNSU.jpg",
+        "vote_average": 7.298
+      },
+      {
+        "tmdb_id": 660263,
+        "title": "Miljonäärimonni",
+        "poster_path": "/rV0cbCmXTim0tlpsgzyZjSewqF5.jpg",
+        "vote_average": 5.0
+      },
+      {
+        "tmdb_id": 660273,
+        "title": "Rintamalotta",
+        "poster_path": "/y2XWy9GIrSn0tkAdGhQRMPUmqHe.jpg",
+        "vote_average": 7.3
+      },
+      {
+        "tmdb_id": 13741,
+        "title": "孤独二兄弟",
+        "poster_path": "/zw9glq6B6ep4ln0t9JEuGWIpil.jpg",
+        "vote_average": 5.111
+      },
+      {
+        "tmdb_id": 661231,
+        "title": "绞肉行动",
+        "poster_path": "/llCkCFr5XMLlirIcYoHazVoJoy8.jpg",
+        "vote_average": 6.5
+      },
+      {
+        "tmdb_id": 472859,
+        "title": "Combat Fatigue Irritability",
+        "poster_path": "/87bqdblcU2z65pFEVpxOdNyMaFn.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 13813,
+        "title": "反抗军",
+        "poster_path": "/kEF847cC9yAkgoeEZPQwnF08p6p.jpg",
+        "vote_average": 6.839
+      }
+    ]
+  },
+  "26310143": {
+    "tmdb_id": 64840,
+    "tmdb_type": "tv",
+    "original_title": "시그널",
+    "overview": "谜案搜查队的刑警朴海英，是一个不满爆棚、对警察充满不信任感的警队异端分子。为了维持生计，海英把才能浪费在了调查名人隐私，然后再卖给媒体的事情上，一直到一部10多年的老无线电响起。而曾在80年代活跃在警界的刑警李材韩，不会耍小聪明，只会向前冲的耿直男人，材韩用无线机与海英联系，开始解决过去的未解事件。",
+    "genres": [
+      "犯罪",
+      "悬疑",
+      "Sci-Fi & Fantasy",
+      "剧情"
+    ],
+    "runtime": null,
+    "release_date": "2016-01-22",
+    "backdrop_path": "/wuFv8PRksmARa0PDRnLAbPtVfUN.jpg",
+    "poster_path": "/z0I8jcDQ4A70TMp12pFZJxaGMo8.jpg",
+    "countries": [
+      "KR"
+    ],
+    "director": "金恩喜",
+    "cast": [
+      {
+        "name": "李帝勋",
+        "character": "Park Hae-young",
+        "profile_path": "/tcG6IT9WMG21hQ1S6ngW583ROpy.jpg"
+      },
+      {
+        "name": "金惠秀",
+        "character": "Cha Soo-hyun",
+        "profile_path": "/26YGO2DXu5p8eNL8WFHhyaH1h9a.jpg"
+      },
+      {
+        "name": "赵震雄",
+        "character": "Lee Jae-han",
+        "profile_path": "/r3o7eKsqVCQu0ppIY88d16VLCsj.jpg"
+      },
+      {
+        "name": "安宰弘",
+        "character": "Bae Geum-joo",
+        "profile_path": "/pypB7S7Wpja3mgfT2iAEKcR7uXp.jpg"
+      }
+    ],
+    "stills": [
+      "/wuFv8PRksmARa0PDRnLAbPtVfUN.jpg",
+      "/lZ15EoOGVtKtiLZnRkEwFcBW1p.jpg",
+      "/bxjcFJJrNkWZvE4FPqBhYG8vecU.jpg",
+      "/5faddxnOVUIRoAK3TqXtZwszYEA.jpg",
+      "/i8DVzXlPYZnJANEoLja1ysXtJ3K.jpg",
+      "/ssNejt42Ri51OwfE49cjE8KhUhx.jpg",
+      "/oqfXJ6IJSZTDKT1rYMEBY6lJn4N.jpg",
+      "/mTIjAxT9yv0L6x01GjOt6RLPkLx.jpg",
+      "/zMVcQIAAAyBgJNEZ4EY2gkd4HCJ.jpg",
+      "/ubKlBRHhJc55Xb1b7nYhHRfBWHI.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 316825,
+        "title": "Sal de mi Playlist",
+        "poster_path": "/xsQdailqMBUkNYvUcUffFdisR40.jpg",
+        "vote_average": 8.9
+      },
+      {
+        "tmdb_id": 316835,
+        "title": "谋杀的滋味",
+        "poster_path": "/iQMSIHR6hPN53h7TILztOZuYOcl.jpg",
+        "vote_average": 7.1
+      },
+      {
+        "tmdb_id": 98149,
+        "title": "Murdered by Morning",
+        "poster_path": "/cNasb3EvhXh3Mks5nB0Uj1TGEVg.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "tmdb_id": 285338,
+        "title": "雪地里的死者：凯伦雷德的审判",
+        "poster_path": "/astpM403t6uRvphO14FZE8Th8Mq.jpg",
+        "vote_average": 7.4
+      },
+      {
+        "tmdb_id": 215815,
+        "title": "假面女王",
+        "poster_path": "/3ha7jjYva3vM4d8TqYFPtukQjSB.jpg",
+        "vote_average": 3.75
+      },
+      {
+        "tmdb_id": 215827,
+        "title": "Affaire suivante",
+        "poster_path": "/cc6Vojeh9AWetb0bWmn2kRskeMT.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 64072,
+        "title": "Undeniable",
+        "poster_path": "/8GixCmMoqysyxLGbNrLXHARkpCg.jpg",
+        "vote_average": 6.0
+      },
+      {
+        "tmdb_id": 32786,
+        "title": "El fantasma de Elena",
+        "poster_path": "/yz4W14jAX3aXlEVNtAFcyZu5Zdh.jpg",
+        "vote_average": 6.9
+      }
+    ]
   }
 }
