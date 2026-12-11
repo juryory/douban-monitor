@@ -20242,5 +20242,209 @@
         "vote_average": 7.1
       }
     ]
+  },
+  "1303017": {
+    "tmdb_id": 26813,
+    "tmdb_type": "movie",
+    "original_title": "Himalaya - L'Enfance d'un chef",
+    "overview": "在与天相连的莽莽群山之中有一座藏族村寨，由于生产的粮食不够自给，世世代代靠运盐为生。老首领天尼的儿子本应是下一任村里的头人，却在运盐的路上意外身亡，而众望所归的继任者卡玛在天尼的眼中则是为夺头人之位而蓄意害死自己儿子的罪犯。在一次新的运盐旅程开始前夕，村子里以老天尼和卡玛分别为首的两派各持一辞，互不相让。最终卡玛带领年轻人在提前于老人们占卜的日子出发，而天尼而带领自己当喇嘛的儿子和孙子以前一群老随从按占卜的日子上路。运盐队伍不仅一路风餐露宿还要应对群山之中意想不到的危险，两支运盐的队伍谁能克服艰难险阻先到达旅途的终点？本片影像风格粗狂绮丽、荡气回肠，宛如仙乐般的藏密梵音贯穿始终，令人心旷神怡。",
+    "genres": [
+      "冒险",
+      "剧情"
+    ],
+    "runtime": 108,
+    "release_date": "1999-09-13",
+    "backdrop_path": "/lJEQru8ODRJlWwqWxVXhU5Babrt.jpg",
+    "poster_path": "/8k0CJq60dS5ZvDvAChqMJRtRc3Q.jpg",
+    "countries": [
+      "France",
+      "Nepal",
+      "Switzerland",
+      "United Kingdom"
+    ],
+    "director": "Eric Valli",
+    "cast": [
+      {
+        "name": "Thilen Lhondup",
+        "character": "Tinle",
+        "profile_path": ""
+      },
+      {
+        "name": "Gurgon Kyap",
+        "character": "Karma",
+        "profile_path": "/1M7kjw5ATndZ9NKlLvazCyUPLqw.jpg"
+      },
+      {
+        "name": "Lhakpa Tsamchoe",
+        "character": "Pema",
+        "profile_path": "/kiodZp3zbkgHEIGfmXQDAug1V57.jpg"
+      },
+      {
+        "name": "Karma Tensing",
+        "character": "Norbou / Urgien",
+        "profile_path": ""
+      },
+      {
+        "name": "Karma Wangel",
+        "character": "Passang",
+        "profile_path": ""
+      },
+      {
+        "name": "Labrang Tundup",
+        "character": "Labrang",
+        "profile_path": ""
+      },
+      {
+        "name": "詹帕·卡尔桑",
+        "character": "Jampa",
+        "profile_path": ""
+      },
+      {
+        "name": "Tsering Dorjee Bawa",
+        "character": "Rabkie",
+        "profile_path": "/gqtAgulrhhThEPSQJwfzYgdTFAH.jpg"
+      }
+    ],
+    "stills": [
+      "/lJEQru8ODRJlWwqWxVXhU5Babrt.jpg",
+      "/5DYhGAL7ZIKkbGiVFsLljbEoZ95.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 11231,
+        "title": "新龙威小子",
+        "poster_path": "/wI3gCi9w1cuUJCiwhviAy46we9Q.jpg",
+        "vote_average": 5.39
+      },
+      {
+        "tmdb_id": 85,
+        "title": "夺宝奇兵：法柜奇兵",
+        "poster_path": "/pinK5cM1EP9JhmQ8EZmcUzQzJnL.jpg",
+        "vote_average": 7.93
+      },
+      {
+        "tmdb_id": 978,
+        "title": "西藏七年",
+        "poster_path": "/qm87HHUew8ICtUCM4asO3gFYvby.jpg",
+        "vote_average": 7.161
+      },
+      {
+        "tmdb_id": 1051976,
+        "title": "À l’Ombre du Chamlang",
+        "poster_path": "/cTiswjry2z7uNSYdUpcoPcCo7Mg.jpg",
+        "vote_average": 10.0
+      },
+      {
+        "tmdb_id": 274175,
+        "title": "Buddha Wild: Monk in a Hut",
+        "poster_path": "/4JeGmEyVPfhgRpDjdtvoV0pxGKh.jpg",
+        "vote_average": 9.5
+      },
+      {
+        "tmdb_id": 1052825,
+        "title": "เฮมิเมตา",
+        "poster_path": "/p59Np184gz7iYRxyc8k9NwuX5tB.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 286090,
+        "title": "喜马拉雅王子",
+        "poster_path": "/bGYQ0Sgq1QwWWx6GfUbZmlJlTeb.jpg",
+        "vote_average": 4.4
+      },
+      {
+        "tmdb_id": 338374,
+        "title": "五个光头的少年",
+        "poster_path": "/lE8Fn8KPNqEoWk7cld5R2z5V3Cq.jpg",
+        "vote_average": 6.9
+      }
+    ]
+  },
+  "36111271": {
+    "tmdb_id": 79063,
+    "tmdb_type": "tv",
+    "original_title": "Cunk on...",
+    "overview": "节目跟随无知的主持人Philomena Cunk追溯历史，看她如何扯蛋和胡诌历史。Philomena Cunk是个虚拟的纪录片主持人，由Diane Morgan饰演。",
+    "genres": [
+      "喜剧",
+      "纪录"
+    ],
+    "runtime": null,
+    "release_date": "2018-04-03",
+    "backdrop_path": "/4nXIoy86Z5kUgKvWNZYyLEqtp7p.jpg",
+    "poster_path": "/b8tMJnIhi1PDjG8FKQGiX7ws8Wc.jpg",
+    "countries": [
+      "GB"
+    ],
+    "director": "查尔顿·布鲁克",
+    "cast": [
+      {
+        "name": "黛安·摩根",
+        "character": "Philomena Cunk",
+        "profile_path": "/46Mdcr9ycOaLCKApoj101Cx1c1S.jpg"
+      }
+    ],
+    "stills": [
+      "/4nXIoy86Z5kUgKvWNZYyLEqtp7p.jpg",
+      "/6ZnJWVZuzGFCVmNdschPRzxeKEc.jpg",
+      "/tI5wQ0XKZ3rION1sdpiAvKBclFC.jpg",
+      "/sG3TB8oVwFVo459Aatky6KNvSpk.jpg",
+      "/4fFwPK5uVJPty6VrO8B0XccNhIO.jpg",
+      "/7uE1NcbktsO17QlTD274HrFWkil.jpg",
+      "/xUYCQjRZjyrou64nCyBDo2z4haW.jpg",
+      "/qC79UkCqmApAYO80t8bhOBy2hp1.jpg",
+      "/z1yrbEAnT7YXncqUPwuEdFLtGGd.jpg",
+      "/fHWwutfXNqg9amORs2sIsMMRsC3.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 213307,
+        "title": "المكتب",
+        "poster_path": "/r55H1Klk1y1GxdJsH2yQdyGfIv7.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "tmdb_id": 62006,
+        "title": "人类：我们所有人的故事",
+        "poster_path": "/n520PLBllRSQHf5iyGK4K0x6Jwa.jpg",
+        "vote_average": 6.842
+      },
+      {
+        "tmdb_id": 1370,
+        "title": "Scully",
+        "poster_path": "/fAp2XA1G6LkW5Rj0mNapVLcCf6o.jpg",
+        "vote_average": 6.5
+      },
+      {
+        "tmdb_id": 246111,
+        "title": "How Are You? It's Alan (Partridge)",
+        "poster_path": "/qk5OdMApS2rY2SrBYdunKPjtGG5.jpg",
+        "vote_average": 6.045
+      },
+      {
+        "tmdb_id": 61872,
+        "title": "Memoria de España",
+        "poster_path": "/5Fd4UEwdjL1xj3Nu6Qf3qwvuSiA.jpg",
+        "vote_average": 7.8
+      },
+      {
+        "tmdb_id": 213607,
+        "title": "姻缘驾到",
+        "poster_path": "/pld9prDswNVzTOnVq835ICnjAaT.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 130290,
+        "title": "Det Hände Här",
+        "poster_path": "/qy9d6a9l0ZTPoLjyIQJwLRLfpaL.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 1489,
+        "title": "吉米·坎摩尔直播秀",
+        "poster_path": "/5pLyAzwrjotRWSJH8NfXX1wuPfZ.jpg",
+        "vote_average": 5.221
+      }
+    ]
   }
 }
