@@ -20446,5 +20446,301 @@
         "vote_average": 5.221
       }
     ]
+  },
+  "1294911": {
+    "tmdb_id": 43874,
+    "tmdb_type": "movie",
+    "original_title": "Camille",
+    "overview": "巴黎风尘女郎玛格丽特约见华维尔男爵却与青年亚芒认识。后俩人在书店相遇，玛得知亚芒每天送花探病，深受感动邀其参加生日宴会。亚芒见她强颜欢笑更加怜惜，遂对她示爱。当晚男爵回来亚芒吃了闭门羹，懊悔之余斥责她无情，请求父亲资助他出国旅行。玛赶去见他并互吐心意，玛同意和男爵分手随他到乡下调养身体。亚芒父亲劝玛放弃亚芒，玛因真心爱亚芒，为其着想，骗亚芒与其分手。几个月后亚芒与男爵及玛在赌场相遇，不料亚满大赢，叫玛随他走，玛拒绝，亚芒盛怒之下加以侮辱，并与男爵决斗，男爵受伤，亚芒畏罪潜逃。玛深爱亚芒，却拒绝任何资助，病情加重，待亚芒了解真相玛已撒手人寰。",
+    "genres": [
+      "剧情",
+      "爱情",
+      "历史"
+    ],
+    "runtime": 109,
+    "release_date": "1936-12-26",
+    "backdrop_path": "/ecHSq4vcOcSatl6kBzxpcEpaQQf.jpg",
+    "poster_path": "/78p9egiU16QpJNvmSVa4Vnr0JUK.jpg",
+    "countries": [
+      "United States"
+    ],
+    "director": "乔治·库克",
+    "cast": [
+      {
+        "name": "葛丽泰·嘉宝",
+        "character": "Marguerite Gautier",
+        "profile_path": "/ioUELyA9cn8eK6w71Pk7lduq5hr.jpg"
+      },
+      {
+        "name": "罗伯特·泰勒",
+        "character": "Armand Duval",
+        "profile_path": "/1CDILPhiOQztlvZwsU55kKBspIV.jpg"
+      },
+      {
+        "name": "莱昂内尔·巴里摩尔",
+        "character": "Monsieur Duval",
+        "profile_path": "/1Tp5aKxF8n6iwTpviwLrxe1krm3.jpg"
+      },
+      {
+        "name": "Elizabeth Allan",
+        "character": "Nichette",
+        "profile_path": "/7qaJPMTLAvNJSBHseWxMBcalYNH.jpg"
+      },
+      {
+        "name": "Jessie Ralph",
+        "character": "Nanine",
+        "profile_path": "/gy4W2M3Jpi4kb7NTc6MPHUhHgc0.jpg"
+      },
+      {
+        "name": "亨利·丹尼尔",
+        "character": "Baron de Varville",
+        "profile_path": "/5g4V2fKBAI5TGjqfItfsnPjqZN9.jpg"
+      },
+      {
+        "name": "Lenore Ulric",
+        "character": "Olympe",
+        "profile_path": "/dPahoyLQvMCp6zjrwP7E4wgJIF5.jpg"
+      },
+      {
+        "name": "Laura Hope Crews",
+        "character": "Prudence Duvernoy",
+        "profile_path": "/jvuIcmYKsCpOwlcQJIbhZ16b5iv.jpg"
+      }
+    ],
+    "stills": [
+      "/ecHSq4vcOcSatl6kBzxpcEpaQQf.jpg",
+      "/axtrpFJWABvXT4rDY8LSSxlg7kj.jpg",
+      "/zQBRU5mpnqPWUrP15NzUGArFwsv.jpg",
+      "/4I7yHdBhGR7QGNG2LUjEvISsKn4.jpg",
+      "/MPAEUL7DlkkvwCYCc6TxNDqXOD.jpg",
+      "/vg6dRwzJ2pulxGCATYogbLlvxjF.jpg",
+      "/fb2LzBfZRIePZYV5TAe8TRYDgDB.jpg",
+      "/oHM5VyHGfMXE0mumr6KOKu08XYX.jpg",
+      "/auBsD5ug5yCL9DWZkcelJN3G1pY.jpg",
+      "/yTIBA4L6O7PNLWAczIVY6rmsrd1.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 461773,
+        "title": "下层人",
+        "poster_path": "/5tquk3KoKtVo5D40gZYjlWWr0mt.jpg",
+        "vote_average": 6.1
+      },
+      {
+        "tmdb_id": 3082,
+        "title": "摩登时代",
+        "poster_path": "/3OR9kt3TIjGoiMtv7OGwM6LGavC.jpg",
+        "vote_average": 8.286
+      },
+      {
+        "tmdb_id": 3083,
+        "title": "史密斯先生到华盛顿",
+        "poster_path": "/70V8v7VBarYjEGkHBeLYICqtqLk.jpg",
+        "vote_average": 7.817
+      },
+      {
+        "tmdb_id": 848507,
+        "title": "Cuesta",
+        "poster_path": "/wx5AwfzBITdoTFKeRvzdrXGm9QY.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 848600,
+        "title": "野蛮创世纪",
+        "poster_path": "/rFPNDdWdkZXQiBmH07tnzUykb3B.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 3870,
+        "title": "一九零零",
+        "poster_path": "/mJZM2v1aSVrRHnnS18sOxEQCfke.jpg",
+        "vote_average": 7.805
+      },
+      {
+        "tmdb_id": 3170,
+        "title": "小鹿斑比",
+        "poster_path": "/hqJIgMETOilzode3fvGiwTHujwv.jpg",
+        "vote_average": 7.014
+      },
+      {
+        "tmdb_id": 3176,
+        "title": "大逃杀",
+        "poster_path": "/iJzrwIZuiLEO8M4gRL0zwn7faOb.jpg",
+        "vote_average": 7.272
+      }
+    ]
+  },
+  "38617828": {
+    "tmdb_id": 1755291,
+    "tmdb_type": "movie",
+    "original_title": "NAZA",
+    "overview": "影片在夜晚的特拉维夫屋顶拍摄，揭示以色列在加沙对巴勒斯坦平民实施大规模杀戮背后的系统。",
+    "genres": [
+      "纪录"
+    ],
+    "runtime": 77,
+    "release_date": "2026-09-25",
+    "backdrop_path": "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+    "poster_path": "/npwjACVKTAe1wTkdZFHex5i92Y1.jpg",
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "director": "יובל אברהם",
+    "cast": [
+      {
+        "name": "יובל אברהם",
+        "character": "Self",
+        "profile_path": "/62uWfsiFDf0pmpmMtFcOlwAfdSj.jpg"
+      },
+      {
+        "name": "本雅明·内塔尼亚胡",
+        "character": "Self (archive footage) (uncredited)",
+        "profile_path": "/bmpbaBWPwvPE0Wp1KyNaj8nfVzL.jpg"
+      },
+      {
+        "name": "Isaac Herzog",
+        "character": "Self (archive footage) (uncredited)",
+        "profile_path": "/fHjietGRcGjqnturSLfPi9kp8eF.jpg"
+      },
+      {
+        "name": "约亚夫·加兰特",
+        "character": "Self (archive footage) (uncredited)",
+        "profile_path": "/qdAVyChixHOiKBnwl4c4BrMV5IV.jpg"
+      }
+    ],
+    "stills": [
+      "/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
+      "/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+      "/qkuEfYYOZTW6ymbZMeyJeYQaMd7.jpg",
+      "/e816gdi0OXuUF2cswQLb9Tccygy.jpg",
+      "/7EzH0dlEN9OZWWBXBWwT5PbMNUz.jpg",
+      "/zwdehcgVC5auuGHHg3EGBHl4kKM.jpg",
+      "/dDKy6eWfzaPgXZ2MOIn6tLuM9F2.jpg",
+      "/8IZ1rgkd0HQRsZ72Dc6Bmz7bgKJ.jpg",
+      "/r9N2yehTqeePFIhyzOOGIvItIFy.jpg",
+      "/tgelvzMFCh07SP1hiMDxBBCFHRt.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 3396,
+        "title": "The Yes Men",
+        "poster_path": "/lbwXEMe4fz6hj3ySwgstRJx38Wz.jpg",
+        "vote_average": 6.827
+      },
+      {
+        "tmdb_id": 1244790,
+        "title": "Mahdi Amel in Gaza: On the Colonial Mode of Production",
+        "poster_path": "/ieIbHkrw07a105gdRoVUpbeyW9m.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 273110,
+        "title": "丰富的记忆",
+        "poster_path": "/iFP507QDdWLduRZzzGviQrsZ77q.jpg",
+        "vote_average": 6.778
+      },
+      {
+        "tmdb_id": 1642350,
+        "title": "Revenge in S&M: An Interview with Hisayasu Sato",
+        "poster_path": "/mbNDC6YZ7Upy85ty7sMl8C3AFNN.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 1641653,
+        "title": "A Guide to Pink: An Interview with Yoshiyuki Hayashida",
+        "poster_path": "/mbNDC6YZ7Upy85ty7sMl8C3AFNN.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 1642685,
+        "title": "Gonzaga: The Slipper Still Fits",
+        "poster_path": "/aCMnco0bzj74lqz9hhG6I7kAyP7.jpg",
+        "vote_average": 2.0
+      },
+      {
+        "tmdb_id": 275087,
+        "title": "Tin Tan",
+        "poster_path": "",
+        "vote_average": 7.2
+      },
+      {
+        "tmdb_id": 1246675,
+        "title": "Kameraden unterm Edelweiß",
+        "poster_path": "/wbwldRVOPUNribCmJsYeLuomVKF.jpg",
+        "vote_average": 7.5
+      }
+    ]
+  },
+  "39031675": {
+    "tmdb_id": 1822400,
+    "tmdb_type": "movie",
+    "original_title": "金哲",
+    "overview": "1983年夏，七岁的尚民到吉童村姥姥家过暑假，遇见了被全村叫作\"傻子\"的金哲。山野间的疯跑嬉戏，抓河蚌、捉迷藏，让尚民读懂了他藏在\"傻\"背后的孤独，而这份不掺杂质的陪伴，也让长久被轻视的金哲，第一次萌生出了为自己赢一次的勇气。夏末，村里摔跤赛开场，金哲第一次代表村子站上赛场赢得尊严。",
+    "genres": [
+      "剧情",
+      "喜剧",
+      "家庭"
+    ],
+    "runtime": 108,
+    "release_date": "2026-11-20",
+    "backdrop_path": "/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg",
+    "poster_path": "/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
+    "countries": [],
+    "director": "金成峰",
+    "cast": [],
+    "stills": [
+      "/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 46925,
+        "title": "Six Pack",
+        "poster_path": "/etxC3zXOFWPHBxDEhBMqiwMj4CM.jpg",
+        "vote_average": 6.4
+      },
+      {
+        "tmdb_id": 1272676,
+        "title": "走走停停",
+        "poster_path": "/73GxpIsOqcFg6kH6aEM6an68X5n.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "tmdb_id": 25445,
+        "title": "开心家族",
+        "poster_path": "/xPePeB56IdkQOwMz8niiFhePOsq.jpg",
+        "vote_average": 6.818
+      },
+      {
+        "tmdb_id": 81232,
+        "title": "养子",
+        "poster_path": "/tO5FI5th4mxvokU8qsPbu9l4ucE.jpg",
+        "vote_average": 6.725
+      },
+      {
+        "tmdb_id": 14544,
+        "title": "冰上迪斯科",
+        "poster_path": "/lStFr3EHTNbnyOdOk2QDCqYGnlR.jpg",
+        "vote_average": 6.9
+      },
+      {
+        "tmdb_id": 829774,
+        "title": "皇后区的某处",
+        "poster_path": "/aS5a4nmFJ7q221fa6z7ACAReaGt.jpg",
+        "vote_average": 6.271
+      },
+      {
+        "tmdb_id": 31459,
+        "title": "三代同堂",
+        "poster_path": "/xmnZQwgNoTuzPr65QwLAEpFu9UP.jpg",
+        "vote_average": 5.977
+      },
+      {
+        "tmdb_id": 13490,
+        "title": "欢迎回家，罗斯科·杰金斯",
+        "poster_path": "/1VzS2bkQHVcIxSeBJifOx65oxHK.jpg",
+        "vote_average": 6.038
+      }
+    ]
   }
 }
