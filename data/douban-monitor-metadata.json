@@ -20742,5 +20742,250 @@
         "vote_average": 6.038
       }
     ]
+  },
+  "1292589": {
+    "tmdb_id": 821,
+    "tmdb_type": "movie",
+    "original_title": "Judgment at Nuremberg",
+    "overview": "由斯潘塞．特蕾西、理查德．威德马克等联合主演的本片是一部群星戏。讲述二战后在纽伦堡提审德国纳粹计划的法律关系者，三个被告提审的原因是给犹太人施行断种手术。担任主审判长的是美国人赫鲁特，他主张其中两个被告无罪；而德国司法部长亚林克竟对此事保持沉默，但检查官罗森上校却激烈的指责被告，因此三个人展开激烈的辩论。审讯继续进行下去。而美国的高级官员们希望能在审判中获提德国所犯罪行的良好证明，因此对审判施以极大的压力，但赫鲁特坚守法律的正义立场，给予了最公正的判决。在宣布判决结果时，只有亚林对赫鲁特审判长的态度表示赞赏。这部电影是社会派制作人斯坦利．克雷默将赫鲁特审判长的回忆录搬上银幕，拍摄而成的，以突出的演技来表现伦理与伦理间的纠缠关系。此片获得最佳男主角金像奖及最佳改编剧本奖。",
+    "genres": [
+      "剧情",
+      "历史"
+    ],
+    "runtime": 191,
+    "release_date": "1961-12-18",
+    "backdrop_path": "/tcyL1OCnkkxotZhRaErfgOT83si.jpg",
+    "poster_path": "/3x1oDbjqdNoHKTg38x8S2pUdCWj.jpg",
+    "countries": [
+      "United States"
+    ],
+    "director": "斯坦利·厄尔·克雷默",
+    "cast": [
+      {
+        "name": "斯宾塞·屈塞",
+        "character": "Dan Haywood",
+        "profile_path": "/aUZUlQjiWvl23stKXzxycb31sen.jpg"
+      },
+      {
+        "name": "伯顿·兰开斯特",
+        "character": "Ernst Janning",
+        "profile_path": "/hQBgFAdk1BrSum7LN4B67m3gj0U.jpg"
+      },
+      {
+        "name": "理查德·威德马克",
+        "character": "Tad Lawson",
+        "profile_path": "/fvR0fQcGTVzmHZUGfPocqT6pRgJ.jpg"
+      },
+      {
+        "name": "玛琳·黛德丽",
+        "character": "Mrs. Bertholt",
+        "profile_path": "/9AxXKUr9CLfy5Lcg3JaNRbWD6Be.jpg"
+      },
+      {
+        "name": "马克西米连·谢尔",
+        "character": "Hans Rolfe",
+        "profile_path": "/nGUOlMAgcXzLAEoQnKXQJ2KvWxb.jpg"
+      },
+      {
+        "name": "朱迪·加兰",
+        "character": "Irene Hoffman Wallner",
+        "profile_path": "/vUsMDyRhHYUdayQosHhBF6knWGh.jpg"
+      },
+      {
+        "name": "蒙哥马利·克利夫特",
+        "character": "Rudolph Petersen",
+        "profile_path": "/h3RqRyQnVBLPkUz7ZcBYLqq7eXl.jpg"
+      },
+      {
+        "name": "威廉·夏特纳",
+        "character": "Harrison Byers",
+        "profile_path": "/8X9RuRmwOYQewfCvGg8zFZejC6U.jpg"
+      }
+    ],
+    "stills": [
+      "/6FIak5XWZqS09Wsrh34OBlvLxOT.jpg",
+      "/tcyL1OCnkkxotZhRaErfgOT83si.jpg",
+      "/1XtrjsGmfGLnlSievLS0d5aZJ48.jpg",
+      "/aSlDcWtKNfRkW0SbsnEjnGBs9jV.jpg",
+      "/ijbHn4Of5D3AjwwiRVkX2yaG5uK.jpg",
+      "/37lz7mPo3AWV2BiaF7TA6ZWqL5u.jpg",
+      "/g8yVrnJ72eOt1Xw4uyYBIsBBE2g.jpg",
+      "/bDsXa3PV3biQ8ZK1tQyK4vlkvCc.jpg",
+      "/wJJ0IwezOHVBWPQk4lffJPvMAea.jpg",
+      "/di5gRiFqhy7dmtuhcou7iWTIldT.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 303,
+        "title": "美人计",
+        "poster_path": "/z0sK14482VZu7vdVYmvncXgcPAi.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "tmdb_id": 307,
+        "title": "罗马，不设防的城市",
+        "poster_path": "/cFSwPnlr8oP8dj5qF0kkHj8Wdc8.jpg",
+        "vote_average": 8.006
+      },
+      {
+        "tmdb_id": 340,
+        "title": "真相大白",
+        "poster_path": "/gk469Y3fJTlbcAkSNMZc4OtETOK.jpg",
+        "vote_average": 7.26
+      },
+      {
+        "tmdb_id": 346,
+        "title": "七武士",
+        "poster_path": "/trW7LvPSPzLzXjmuc05KNWYw0yf.jpg",
+        "vote_average": 8.452
+      },
+      {
+        "tmdb_id": 269,
+        "title": "精疲力尽",
+        "poster_path": "/1WyeqBB0ndbZ9jPkKEPf91VraCk.jpg",
+        "vote_average": 7.472
+      },
+      {
+        "tmdb_id": 284,
+        "title": "桃色公寓",
+        "poster_path": "/neFYFnQEzwInLgicb15TFnAZfj3.jpg",
+        "vote_average": 8.189
+      },
+      {
+        "tmdb_id": 289,
+        "title": "卡萨布兰卡",
+        "poster_path": "/DTLjiJQ1hSHpKCcmOKmck2wG3n.jpg",
+        "vote_average": 8.144
+      },
+      {
+        "tmdb_id": 387,
+        "title": "从海底出击",
+        "poster_path": "/veTHiBK1MEPueflQKfwgOglaIQn.jpg",
+        "vote_average": 8.092
+      }
+    ]
+  },
+  "37854570": {
+    "tmdb_id": 1623160,
+    "tmdb_type": "movie",
+    "original_title": "En nombre de otro",
+    "overview": "平安夜清晨，一名男子走进警局，供认自己杀了两三个人。然而，比这番供述更令人费解的是，他为何选择在此时自首，又想通过认罪达到什么目的？随着调查展开，他的故事很快与另一桩看似早已结案、却处处违背常理的案件交织在一起。",
+    "genres": [
+      "悬疑",
+      "惊悚",
+      "剧情"
+    ],
+    "runtime": 126,
+    "release_date": "2026-12-11",
+    "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+    "poster_path": "/9xXVga5O4VKuJuwCDH4BXbgpYfd.jpg",
+    "countries": [
+      "Spain"
+    ],
+    "director": "奥里奥尔·保罗",
+    "cast": [
+      {
+        "name": "Eduard Fernández",
+        "character": "Ezequiel",
+        "profile_path": "/1oBOegVHnzjNAU3PFsulfYApEb8.jpg"
+      },
+      {
+        "name": "马里奥·卡萨斯",
+        "character": "Víctor",
+        "profile_path": "/y0H8jDiOZqYKZkamv2z4cV9FLsl.jpg"
+      },
+      {
+        "name": "布兰卡·苏亚雷兹",
+        "character": "Mirna",
+        "profile_path": "/otfekDB4sJbZeXavqyC0CKadSkQ.jpg"
+      },
+      {
+        "name": "Nicolás Francella",
+        "character": "Sergio",
+        "profile_path": "/tlWkiXvp97e7g23L2OQi79QyVMB.jpg"
+      },
+      {
+        "name": "Alexandra Jiménez",
+        "character": "Paula",
+        "profile_path": "/2dRN4aqsNgO9Um2f3FUWSx5WMcx.jpg"
+      },
+      {
+        "name": "Blanca Parés",
+        "character": "Peque",
+        "profile_path": "/rYxbnL5YuT4hA1gCdWvy9ON1w1R.jpg"
+      },
+      {
+        "name": "Javier Beltrán",
+        "character": "Oficial Sanz",
+        "profile_path": "/9vR2zuPUu4qUmM5pAJ4T8BjS6G8.jpg"
+      },
+      {
+        "name": "阿娜·瓦格纳",
+        "character": "Goodrich",
+        "profile_path": "/bDXE4wrVChAw0Sb6n1UPl2M6vat.jpg"
+      }
+    ],
+    "stills": [
+      "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "/9qAQeiTQo8EwG7kVEZEtzThUKw9.jpg",
+      "/vNlxEwDDe3SiTIDECLvyc5LqVfl.jpg",
+      "/4DqrbOv2NFHh0J5W4y4e2FYN2sr.jpg",
+      "/9pqvmvW09UISTjNsBBTDWTJxOao.jpg",
+      "/aAI8pqyTRnrNQY8MjhLLYR77KCy.jpg",
+      "/9NN5QLuzI8gQD1rgttgsOoz8xfT.jpg",
+      "/umpA9MNlEzJmCC0CwgwHSRUKuCu.jpg",
+      "/7vek5CyyIWiGCkm6W8prp53d1kW.jpg",
+      "/pfN6JmSgvrMXS5SXRglGS2i4cCp.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 14211,
+        "title": "狮口惊魂",
+        "poster_path": "/76wwg1nwHCXStafy1967NaR0J6k.jpg",
+        "vote_average": 5.802
+      },
+      {
+        "tmdb_id": 283686,
+        "title": "走出黑暗",
+        "poster_path": "/Lql2rnNRmKJrjq4FhEUh7IwkNd.jpg",
+        "vote_average": 5.042
+      },
+      {
+        "tmdb_id": 662400,
+        "title": "日子",
+        "poster_path": "/sqI6aCka4Ngf3Dlbi7xJ9ww5yjP.jpg",
+        "vote_average": 6.189
+      },
+      {
+        "tmdb_id": 474538,
+        "title": "孤狼之血",
+        "poster_path": "/n5hJrMMTrn3Yip9D9rcXcZwURwk.jpg",
+        "vote_average": 7.2
+      },
+      {
+        "tmdb_id": 474764,
+        "title": "乡间小屋",
+        "poster_path": "/7lexlFf2yUPFBl6oiGNV5tuk3cu.jpg",
+        "vote_average": 6.101
+      },
+      {
+        "tmdb_id": 21334,
+        "title": "小鞋子",
+        "poster_path": "/l8cIiVKgn7phW2GcVJZ6OPk2RnC.jpg",
+        "vote_average": 7.884
+      },
+      {
+        "tmdb_id": 1466115,
+        "title": "即使，这份恋情今晚会从世上消失",
+        "poster_path": "/kNqF9yVNStSsMRN9cshKwHnn8Ec.jpg",
+        "vote_average": 8.506
+      },
+      {
+        "tmdb_id": 21876,
+        "title": "战俘列车",
+        "poster_path": "/7Y27Ev3HGx6kKfK7XIjmR8FUb0k.jpg",
+        "vote_average": 7.052
+      }
+    ]
   }
 }
