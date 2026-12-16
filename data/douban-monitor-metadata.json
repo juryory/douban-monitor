@@ -21221,5 +21221,128 @@
         "vote_average": 7.659
       }
     ]
+  },
+  "24773958": {
+    "tmdb_id": 299536,
+    "tmdb_type": "movie",
+    "original_title": "Avengers: Infinity War",
+    "overview": "随着强大的灭霸即将给宇宙带来毁灭，复仇者联盟及其超级英雄盟友将赌上一切，迎接一场史无前例的终极对决。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
+    "genres": [
+      "冒险",
+      "动作",
+      "科幻"
+    ],
+    "runtime": 156,
+    "release_date": "2018-04-25",
+    "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+    "poster_path": "/bexcd0yH5lmX3fH2Amc1JQAWTMS.jpg",
+    "countries": [
+      "United States"
+    ],
+    "director": "乔·罗素",
+    "cast": [
+      {
+        "name": "小罗伯特·唐尼",
+        "character": "Tony Stark / Iron Man",
+        "profile_path": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
+      },
+      {
+        "name": "克里斯·埃文斯",
+        "character": "Steve Rogers / Captain America",
+        "profile_path": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
+      },
+      {
+        "name": "克里斯·海姆斯沃斯",
+        "character": "Thor",
+        "profile_path": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+      },
+      {
+        "name": "乔什·布洛林",
+        "character": "Thanos",
+        "profile_path": "/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
+      },
+      {
+        "name": "马克·鲁法洛",
+        "character": "Bruce Banner / Hulk",
+        "profile_path": "/iYzEb3Aaz294F9QwXjqwNfXjLiG.jpg"
+      },
+      {
+        "name": "斯嘉丽·约翰逊",
+        "character": "Natasha Romanoff / Black Widow",
+        "profile_path": "/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+      },
+      {
+        "name": "唐·钱德尔",
+        "character": "James Rhodes / War Machine",
+        "profile_path": "/umhTmcVF26qZKEpSfG1ZNpcbs9D.jpg"
+      },
+      {
+        "name": "本尼迪克特·康伯巴奇",
+        "character": "Doctor Strange",
+        "profile_path": "/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+      }
+    ],
+    "stills": [
+      "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+      "/bOGkgRGdhrBYJSLpXaxhXVstddV.jpg",
+      "/k3xGG77CAiB0Wr2Y1H3ApihKTkk.jpg",
+      "/lmZFxXgJE3vgrciwuDib0N8CfQo.jpg",
+      "/kbGO5mHPK7rh516MgAIJUQ9RvqD.jpg",
+      "/sbpTzyKkBedre1CjExJMNawEbHB.jpg",
+      "/fjzjVPGJoHDIiK6cFvebcmhxDA7.jpg",
+      "/wWwocFodRqwuoPRNxmD5LQUHRyD.jpg",
+      "/icUSGFn22cP2BQ0tXCIsykWVCQ.jpg",
+      "/qeGfJ3NJ967wjRRy9mLjHcjBnE9.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 268531,
+        "title": "内裤队长",
+        "poster_path": "/yWzAthLfgcC6XQ24vveFpuZjxrv.jpg",
+        "vote_average": 6.312
+      },
+      {
+        "tmdb_id": 217,
+        "title": "夺宝奇兵4：水晶头骨王国",
+        "poster_path": "/sqafQpyJxYoRaR6oMNjjceEYB7W.jpg",
+        "vote_average": 6.029
+      },
+      {
+        "tmdb_id": 229,
+        "title": "科学怪人的新娘",
+        "poster_path": "/5241zUwe7rC17MNc2QpCBKKdp1N.jpg",
+        "vote_average": 7.487
+      },
+      {
+        "tmdb_id": 154,
+        "title": "星际旅行2：可汗怒吼",
+        "poster_path": "/I1TxmhS1BdZNIZIdlGPfuhg18T.jpg",
+        "vote_average": 7.461
+      },
+      {
+        "tmdb_id": 155,
+        "title": "蝙蝠侠：黑暗骑士",
+        "poster_path": "/qYB7QqwT1NtTW9aCwtopGy80rmA.jpg",
+        "vote_average": 8.542
+      },
+      {
+        "tmdb_id": 157,
+        "title": "星际旅行3：石破天惊",
+        "poster_path": "/Aa6fQItWwfC6YKUNkxyMCCcMrOb.jpg",
+        "vote_average": 6.592
+      },
+      {
+        "tmdb_id": 158,
+        "title": "敲开天堂的门",
+        "poster_path": "/2Ca1ZAwtBAPlzPCrvWyigCQt7VI.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "tmdb_id": 165,
+        "title": "回到未来2",
+        "poster_path": "/gUuzd7UqJyhFW69T6GTDXrmnfJN.jpg",
+        "vote_average": 7.783
+      }
+    ]
   }
 }
