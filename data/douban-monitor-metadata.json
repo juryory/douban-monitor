@@ -21542,5 +21542,128 @@
         "vote_average": 8.163
       }
     ]
+  },
+  "33404425": {
+    "tmdb_id": 104960,
+    "tmdb_type": "tv",
+    "original_title": "隐秘的角落",
+    "overview": "该剧改编自紫金陈推理小说《坏小孩》，讲述了沿海小城的三个孩子在景区游玩时无意拍摄记录了一次谋杀，他们的冒险也由此展开。扑朔迷离的案情，将几个家庭裹挟其中，带向不可预知的未来……",
+    "genres": [
+      "犯罪",
+      "悬疑",
+      "剧情"
+    ],
+    "runtime": 48,
+    "release_date": "2020-06-16",
+    "backdrop_path": "/22DU3JT5EJ6fCkCUB8iYgwI8stO.jpg",
+    "poster_path": "/zlaml7IKAIPa3NJE9LhRveELD0v.jpg",
+    "countries": [
+      "CN"
+    ],
+    "director": "辛爽",
+    "cast": [
+      {
+        "name": "秦昊",
+        "character": "Zhang Dongsheng",
+        "profile_path": "/nBlIPKKCj5x4hBPLAKGacwTUdlQ.jpg"
+      },
+      {
+        "name": "王景春",
+        "character": "Chen Guansheng",
+        "profile_path": "/hc5Qcb6NXWmW8PXEqEJOv9WHYF6.jpg"
+      },
+      {
+        "name": "荣梓杉",
+        "character": "Zhu Chaoyang",
+        "profile_path": "/qNEzWQ3TMHx7ggSxPCKNTS8yJnD.jpg"
+      },
+      {
+        "name": "史彭元",
+        "character": "Yan Liang",
+        "profile_path": "/f9XbRis8WOXcFnLGD79jRBD2a2V.jpg"
+      },
+      {
+        "name": "王圣迪",
+        "character": "Pu Pu",
+        "profile_path": "/qzIvb24KlEoo9l3m6hR4FocUf5r.jpg"
+      },
+      {
+        "name": "张颂文",
+        "character": "Zhu Yongping",
+        "profile_path": "/niMrmo5vkWJVcIwIt7rgmXPTBPi.jpg"
+      },
+      {
+        "name": "刘琳",
+        "character": "Zhou Chunhong",
+        "profile_path": "/62SqxzF2YsvUtAPbEQsjpmxNRTR.jpg"
+      },
+      {
+        "name": "李梦",
+        "character": "Wang Yao",
+        "profile_path": "/uMOoic1tyHlzFFG4NdCsiDXZKE1.jpg"
+      }
+    ],
+    "stills": [
+      "/22DU3JT5EJ6fCkCUB8iYgwI8stO.jpg",
+      "/oihjMOklfaMFXHtMDwWxAJ0sTEJ.jpg",
+      "/oj1fnxfhQBVlrZsxRir7THPJHbP.jpg",
+      "/wKRprQucdytghdejDBM2Qp6U89d.jpg",
+      "/tNszo9I0ptzpQgzBfatXyxyDocM.jpg",
+      "/leAFxL4NtWGIMyVOwZZeFbGna4Q.jpg",
+      "/seNgvg1zsHPdH1Fdu0OyW0KSara.jpg",
+      "/2USOqJiQJl0aaewVLBSapt0x6L9.jpg",
+      "/4WhEGBXK91CZdMR8lnuoA7yWG7K.jpg",
+      "/jQNb7e6XIc7n96ZQcOLoTlycQu7.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 101888,
+        "title": "Les orphelins de Duplessis",
+        "poster_path": "/b7tAhkaCgclsrUHQbYYHhMsKcom.jpg",
+        "vote_average": 8.0
+      },
+      {
+        "tmdb_id": 61555,
+        "title": "失踪",
+        "poster_path": "/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
+        "vote_average": 7.2
+      },
+      {
+        "tmdb_id": 132629,
+        "title": "瑞卡",
+        "poster_path": "/t1aNw7x7YrXxyG1aPmXKGTuo0rJ.jpg",
+        "vote_average": 5.6
+      },
+      {
+        "tmdb_id": 132925,
+        "title": "衣袖红镶边",
+        "poster_path": "/hhRF3C74HPZOKf5bDOh2whfo2sf.jpg",
+        "vote_average": 7.6
+      },
+      {
+        "tmdb_id": 216576,
+        "title": "我们那微不足道的落幕",
+        "poster_path": "/891x3y5wyWQw73oe1KV14trZak5.jpg",
+        "vote_average": 6.833
+      },
+      {
+        "tmdb_id": 130018,
+        "title": "站住！花小姐",
+        "poster_path": "/4YK1Gwbxhd1BujGOMbYlwdzCTc0.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 61670,
+        "title": "治愈者",
+        "poster_path": "/2GAjSv9xDcA5x1xG0vcLjzxB0yZ.jpg",
+        "vote_average": 8.3
+      },
+      {
+        "tmdb_id": 61663,
+        "title": "四月是你的谎言",
+        "poster_path": "/jNF9u45UNiwkIL2l5HEy0Ns8nTb.jpg",
+        "vote_average": 8.6
+      }
+    ]
   }
 }
