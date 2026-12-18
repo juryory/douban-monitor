@@ -21665,5 +21665,78 @@
         "vote_average": 8.6
       }
     ]
+  },
+  "38903411": {
+    "tmdb_id": 336651,
+    "tmdb_type": "tv",
+    "original_title": "持械入宋",
+    "overview": "宋末年，烽火连天。一支执行任务的现代五人小队，意外坠入时空隧道，全员携械穿越到大宋。队长林昭京片子冷静果决，统帅全局。狙击手谢长风、军械师马振邦-一口东北大碴子，战力拉满。通信兵王浩川-广东仔，情报组网，眼观六路。湘妹子医官陈素--妙手回春，战地玫瑰。以现代人的视角看大宋，这将是一场现代与古代的文化冲突，将是一场科技的降维碾压。大宋注定将不再平凡。",
+    "genres": [
+      "动画",
+      "动作冒险",
+      "剧情"
+    ],
+    "runtime": null,
+    "release_date": "2026-07-29",
+    "backdrop_path": "/vLetoQ5UUu0KFjBmH8e0P5zTyEl.jpg",
+    "poster_path": "/ms4StC66P1Yw9j4TWP8h76K98gh.jpg",
+    "countries": [
+      "CN"
+    ],
+    "director": "",
+    "cast": [],
+    "stills": [
+      "/vLetoQ5UUu0KFjBmH8e0P5zTyEl.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 254263,
+        "title": "富翁教师",
+        "poster_path": "/6O5AW9TXdisbgLfMVb8nbkzvRo9.jpg",
+        "vote_average": 7.0
+      },
+      {
+        "tmdb_id": 8705,
+        "title": "虚空",
+        "poster_path": "/upnBcuxfXhvid0DrpqZxLB9bKDK.jpg",
+        "vote_average": 6.75
+      },
+      {
+        "tmdb_id": 104361,
+        "title": "血液机器",
+        "poster_path": "/8d75XxMJ74MzauoWbonYL8O4Ohn.jpg",
+        "vote_average": 6.909
+      },
+      {
+        "tmdb_id": 68099,
+        "title": "数码宝贝宇宙：应用怪兽",
+        "poster_path": "/tDWK6CK3UYkZWH6tEtitxQAKiyb.jpg",
+        "vote_average": 8.3
+      },
+      {
+        "tmdb_id": 11235,
+        "title": "徽章战士",
+        "poster_path": "/ahzidbJO3YZKD0F1Yfe7s7SPD3e.jpg",
+        "vote_average": 8.343
+      },
+      {
+        "tmdb_id": 72548,
+        "title": "你也是人类吗",
+        "poster_path": "/5gRKiZMN49TICCRP0pjaLKYJNWK.jpg",
+        "vote_average": 8.1
+      },
+      {
+        "tmdb_id": 257762,
+        "title": "陆地键仙",
+        "poster_path": "/6U3zOASUqAffUh9eShy9Xag3aSz.jpg",
+        "vote_average": 7.0
+      },
+      {
+        "tmdb_id": 224412,
+        "title": "青春之城",
+        "poster_path": "/9fSdPNySujjU2Kcz3KgXnlxO7lm.jpg",
+        "vote_average": 6.5
+      }
+    ]
   }
 }
