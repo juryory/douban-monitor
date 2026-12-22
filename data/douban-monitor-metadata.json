@@ -21738,5 +21738,129 @@
         "vote_average": 6.5
       }
     ]
+  },
+  "36899714": {
+    "tmdb_id": 656908,
+    "tmdb_type": "movie",
+    "original_title": "रामायणम्",
+    "overview": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
+    "genres": [
+      "动作",
+      "冒险",
+      "奇幻"
+    ],
+    "runtime": 195,
+    "release_date": "2026-11-05",
+    "backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+    "poster_path": "/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
+    "countries": [
+      "India",
+      "United Kingdom"
+    ],
+    "director": "尼特什·提瓦瑞",
+    "cast": [
+      {
+        "name": "兰比尔·卡普尔",
+        "character": "Rama / Parashurama",
+        "profile_path": "/ymYNHV9luwgyrw17NXHqbOWTQkg.jpg"
+      },
+      {
+        "name": "亚什",
+        "character": "Dashanan Ravana",
+        "profile_path": "/es8St0vl9otL1XAAZJKYmNpL3Wy.jpg"
+      },
+      {
+        "name": "赛·帕拉维",
+        "character": "Sita",
+        "profile_path": "/qAPdGKUIUEzLibdgVCey7oKvvME.jpg"
+      },
+      {
+        "name": "Ravi Dubey",
+        "character": "Lakshmana",
+        "profile_path": "/dUhZ0E8nchBkjYV0okWfj4BLxy2.jpg"
+      },
+      {
+        "name": "阿伦·戈维尔",
+        "character": "King Dashrath",
+        "profile_path": "/xgefRNWurCiwyLSlpnDGgfMIF7H.jpg"
+      },
+      {
+        "name": "修芭娜",
+        "character": "Kaikesi",
+        "profile_path": "/t6niRFC3xCV6hJSuyC9ACWLSVXu.jpg"
+      },
+      {
+        "name": "लारा दत्ता",
+        "character": "Kaikeyi",
+        "profile_path": "/tt0qUlMx7tlDa8XyhBm6OQPurG0.jpg"
+      },
+      {
+        "name": "拉库尔·普雷特·辛格",
+        "character": "Surpanakha",
+        "profile_path": "/4n4MmOFNyxKc4qMfzyapglvDDlF.jpg"
+      }
+    ],
+    "stills": [
+      "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+      "/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+      "/kheHanb28KxJy0LgVjgmyDDVejN.jpg",
+      "/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
+      "/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
+      "/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
+      "/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
+      "/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg",
+      "/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg",
+      "/kJAklyTOaIu3BTxYGtlw3m1HlHo.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 42330,
+        "title": "大闹西游",
+        "poster_path": "/17qLr7WaMg2XMwzeQs6xHAw0xeA.jpg",
+        "vote_average": 5.5
+      },
+      {
+        "tmdb_id": 1690353,
+        "title": "Feather Wars",
+        "poster_path": "/yZtaOXrAigCAbtsTxd0Yqzl5zY2.jpg",
+        "vote_average": 10.0
+      },
+      {
+        "tmdb_id": 42512,
+        "title": "尼伯龙根2：克里姆希尔德的复仇",
+        "poster_path": "/r4qAYbpdWGTKSAMIzQfMEcTFpMc.jpg",
+        "vote_average": 7.6
+      },
+      {
+        "tmdb_id": 1486475,
+        "title": "恶未眠",
+        "poster_path": "/wFjWt33Atg3j43hR7Q0cH1y9uY6.jpg",
+        "vote_average": 7.9
+      },
+      {
+        "tmdb_id": 498448,
+        "title": "凯萨里",
+        "poster_path": "/eYrxhzts6cnJEckrd8b8hid0UtA.jpg",
+        "vote_average": 7.118
+      },
+      {
+        "tmdb_id": 1487481,
+        "title": "Saq Nikté and the Spirit of the Mask",
+        "poster_path": "/3BnXjphTm2KfY9auOxQYrZ7rZiE.jpg",
+        "vote_average": 10.0
+      },
+      {
+        "tmdb_id": 299537,
+        "title": "惊奇队长",
+        "poster_path": "/pTEZa8AdvJPTpRtl4M8MCRicqu7.jpg",
+        "vote_average": 6.759
+      },
+      {
+        "tmdb_id": 32909,
+        "title": "花木兰",
+        "poster_path": "/6p7AZ4XM4Ox8xUjyre38pnghXDm.jpg",
+        "vote_average": 7.5
+      }
+    ]
   }
 }
