@@ -21862,5 +21862,109 @@
         "vote_average": 7.5
       }
     ]
+  },
+  "37033221": {
+    "tmdb_id": 308085,
+    "tmdb_type": "tv",
+    "original_title": "反人类暴行",
+    "overview": "1992年，哈尔滨731陈列馆工作人员小金在整理史料时，发现这段历史的记录残缺不全，为寻找真相，他踏上了一场跨越数十年的跨国取证之旅，逐渐还原出那段被尘封的黑暗岁月真相。故事采取双时间线叙事，镜头回到日军侵华期间的哈尔滨，通过几个当事人的视角，深刻揭露日军731部队残酷的人体实验和泯灭人性的暴行，鞭笞日本军国主义的反人类本质，凸显中国人民坚韧的抗争精神。",
+    "genres": [
+      "War & Politics"
+    ],
+    "runtime": null,
+    "release_date": "2025-12-13",
+    "backdrop_path": "/yl6dNFGmrHEjV29OOLTwfd6RhJd.jpg",
+    "poster_path": "/cL4ZSWP1pisgiryVNPTDLxnk2ok.jpg",
+    "countries": [
+      "CN"
+    ],
+    "director": "",
+    "cast": [
+      {
+        "name": "江奇霖",
+        "character": "Tong Changfu",
+        "profile_path": "/omCNL16ymaxf6e15EIeLxyyUC0.jpg"
+      },
+      {
+        "name": "章宇",
+        "character": "Chen Ruping / Ryohei Arakawa",
+        "profile_path": "/5l3SI2RKP9bbX6MkTqnCjdYRVip.jpg"
+      },
+      {
+        "name": "尹正",
+        "character": "Kojima Yukio",
+        "profile_path": "/gRLIv5s4aQivkIFyx3K3ukTpICw.jpg"
+      },
+      {
+        "name": "兰西雅",
+        "character": "Tong Yulan",
+        "profile_path": "/62rH0dD6nC9ge0jwEdlgFfuhuIF.jpg"
+      },
+      {
+        "name": "韩静",
+        "character": "Xu Guifen",
+        "profile_path": "/6NjXhyd5kdfxlsVepW65Z1URu65.jpg"
+      },
+      {
+        "name": "文相吉",
+        "character": "Shi Nian Zi",
+        "profile_path": "/b6o8VQwNufr2xBwwQTBOdyELojZ.jpg"
+      }
+    ],
+    "stills": [
+      "/yl6dNFGmrHEjV29OOLTwfd6RhJd.jpg",
+      "/mPZgA3bKjYdxiVFzvdZytjrQVrA.jpg",
+      "/caasgQwefvSyjTpHO4yJa57aj7M.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 213472,
+        "title": "乱世佳人",
+        "poster_path": "/6lf50hpsCobMKobW21gDSodLVEy.jpg",
+        "vote_average": 8.0
+      },
+      {
+        "tmdb_id": 814,
+        "title": "怒海英雄",
+        "poster_path": "/wF4O8zmo2O0B6dQpzTDYruKOpcA.jpg",
+        "vote_average": 7.716
+      },
+      {
+        "tmdb_id": 450,
+        "title": "Island at War",
+        "poster_path": "/3oUF4FPo6R87bw9xOdKLSBBNgV6.jpg",
+        "vote_average": 7.9
+      },
+      {
+        "tmdb_id": 497,
+        "title": "Lipstick on Your Collar",
+        "poster_path": "/87bxyjSx1DZPicwEYzEIoAdLVSR.jpg",
+        "vote_average": 6.9
+      },
+      {
+        "tmdb_id": 61444,
+        "title": "澳新军团女孩",
+        "poster_path": "/odnMnf2wKKq5cvBSc2xH7TaXQV9.jpg",
+        "vote_average": 7.0
+      },
+      {
+        "tmdb_id": 61241,
+        "title": "深红战场",
+        "poster_path": "/gFHTFvCaR9cdMYXLCaGzB3LkHtW.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "tmdb_id": 225,
+        "title": "沙普",
+        "poster_path": "/adoq3P4qCeDquGXjtcwDDXECESH.jpg",
+        "vote_average": 7.961
+      },
+      {
+        "tmdb_id": 215578,
+        "title": "Sword of Honour",
+        "poster_path": "",
+        "vote_average": 9.0
+      }
+    ]
   }
 }
