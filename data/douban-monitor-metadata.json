@@ -21966,5 +21966,250 @@
         "vote_average": 9.0
       }
     ]
+  },
+  "1295038": {
+    "tmdb_id": 671,
+    "tmdb_type": "movie",
+    "original_title": "Harry Potter and the Philosopher's Stone",
+    "overview": "11岁的哈利·波特从小寄住在姨妈家，长期受到不公正的对待。生日当天，海格带来一封霍格沃茨魔法学校的录取通知书，哈利由此得知自己是一名巫师，并开启了全新的魔法世界生活。改编自英国作家J.K.罗琳的同名小说。",
+    "genres": [
+      "冒险",
+      "奇幻"
+    ],
+    "runtime": 152,
+    "release_date": "2001-11-16",
+    "backdrop_path": "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+    "poster_path": "/rUcN8fnvb6R8GY1NttAoLyjsRw0.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "director": "克里斯·哥伦布",
+    "cast": [
+      {
+        "name": "丹尼尔·雷德克里夫",
+        "character": "Harry Potter",
+        "profile_path": "/uUFfo8RANo7tuckB6AZAnESne55.jpg"
+      },
+      {
+        "name": "鲁伯特·格林特",
+        "character": "Ron Weasley",
+        "profile_path": "/hYSX3RIxe2nA6A9EBfEDYZ36mYF.jpg"
+      },
+      {
+        "name": "艾玛·沃森",
+        "character": "Hermione Granger",
+        "profile_path": "/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
+      },
+      {
+        "name": "理查德·哈里斯",
+        "character": "Albus Dumbledore",
+        "profile_path": "/oJIS8QUOCfLUhsfK7kROkLHVyJh.jpg"
+      },
+      {
+        "name": "汤姆·费尔顿",
+        "character": "Draco Malfoy",
+        "profile_path": "/etmtUBzJ1i1XJTLS6MkotJFE1se.jpg"
+      },
+      {
+        "name": "艾伦·瑞克曼",
+        "character": "Severus Snape",
+        "profile_path": "/1EearzPgXkmYFKvECfWNrctIFT9.jpg"
+      },
+      {
+        "name": "罗彼·考特拉尼",
+        "character": "Hagrid",
+        "profile_path": "/kK4YIz7SUdhbPndApdi12CsZ43K.jpg"
+      },
+      {
+        "name": "玛吉·史密斯",
+        "character": "Professor McGonagall",
+        "profile_path": "/i7vcF4KzJTgH6kO0TqURuEEfoU3.jpg"
+      }
+    ],
+    "stills": [
+      "/qrKcg4CbBm3165QNT3kQWQnqlTM.jpg",
+      "/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "/hziiv14OpD73u9gAak4XDDfBKa2.jpg",
+      "/4GlSMUpzSd3cliYGFJVziSDX53S.jpg",
+      "/bfh9Z3Ghz4FOJAfLOAhmc3ccnHU.jpg",
+      "/pajKyahlPPggk0k5LiA2v4kwWqn.jpg",
+      "/1XAC6RPT01UX9EQGy2JVn5c8pgy.jpg",
+      "/hwInwXo34ji3QfcNXvFBC3GX2TA.jpg",
+      "/5jkE2SzR5uR2egEb1rRhF22JyWN.jpg",
+      "/t3LicFpYHeYpwqm7L5wDpd22hL5.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 848112,
+        "title": "世界之王",
+        "poster_path": "/yk2zKkkSfq3ZbO6UOFBWLXfeIgN.jpg",
+        "vote_average": 7.6
+      },
+      {
+        "tmdb_id": 649314,
+        "title": "新封神姜子牙",
+        "poster_path": "/fTQJXjrG7Zqk5Xlmr0Lj9utd0Ya.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "tmdb_id": 235,
+        "title": "伴我同行",
+        "poster_path": "/tZfxcKsxeXkUR1pqxHrA3QPjDB8.jpg",
+        "vote_average": 7.831
+      },
+      {
+        "tmdb_id": 252,
+        "title": "欢乐糖果屋",
+        "poster_path": "/443AFJ2Y999STMIwblF8Bm7admo.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "tmdb_id": 253,
+        "title": "007：你死我活",
+        "poster_path": "/pmJMiBtY1PwffUNhOKxDnSQ2wSv.jpg",
+        "vote_average": 6.499
+      },
+      {
+        "tmdb_id": 848538,
+        "title": "阿盖尔：神秘特工",
+        "poster_path": "/pTe15LW1GlNsiF3CzZgsNBcWkOC.jpg",
+        "vote_average": 5.969
+      },
+      {
+        "tmdb_id": 141,
+        "title": "死亡幻觉",
+        "poster_path": "/zkFYMf4yvifziIVIBo55ux2hpSw.jpg",
+        "vote_average": 7.758
+      },
+      {
+        "tmdb_id": 105,
+        "title": "回到未来",
+        "poster_path": "/6fkVKq5LcZ6RJ4EaH84lJELDLJJ.jpg",
+        "vote_average": 8.332
+      }
+    ]
+  },
+  "36343738": {
+    "tmdb_id": 224377,
+    "tmdb_type": "tv",
+    "original_title": "Harry Potter",
+    "overview": "少年哈利·波特进入霍格沃茨魔法学校，在魔法世界结识伙伴、学习魔法，并逐渐发现自己的身世与黑魔王伏地魔之间的联系。成长过程中，他与朋友们共同面对接连而来的危险与挑战。",
+    "genres": [
+      "Sci-Fi & Fantasy",
+      "动作冒险"
+    ],
+    "runtime": null,
+    "release_date": "2026-12-25",
+    "backdrop_path": "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+    "poster_path": "/dqPKf8Ox9YGaeDIo7M9CKDbpQ1L.jpg",
+    "countries": [
+      "US"
+    ],
+    "director": "Francesca Gardiner",
+    "cast": [
+      {
+        "name": "多米尼克·麦克劳克林",
+        "character": "Harry Potter",
+        "profile_path": "/bwowrScWZtW7L3gDMFHxdOPEcsc.jpg"
+      },
+      {
+        "name": "阿拉贝拉·斯坦顿",
+        "character": "Hermione Granger",
+        "profile_path": "/nbOnMASJ261s7VkqbVZYRjG2Lrj.jpg"
+      },
+      {
+        "name": "阿拉斯泰尔·斯托特",
+        "character": "Ron Weasley",
+        "profile_path": "/nd5iZ1KgsycYR3j7iKna9qA31cC.jpg"
+      },
+      {
+        "name": "帕帕·厄希度",
+        "character": "Severus Snape",
+        "profile_path": "/qOPbY9zD3DHXzLnu0U9aNKT6Y7t.jpg"
+      },
+      {
+        "name": "尼克·弗罗斯特",
+        "character": "Rubeus Hagrid",
+        "profile_path": "/2CHS4t6miNGLgMQAjhFqb4fFuKS.jpg"
+      },
+      {
+        "name": "约翰·利思戈",
+        "character": "Albus Dumbledore",
+        "profile_path": "/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
+      },
+      {
+        "name": "珍妮特·麦克蒂尔",
+        "character": "Minerva McGonagall",
+        "profile_path": "/qOKAI6aunD4J5MXiwwomAhI3jI2.jpg"
+      },
+      {
+        "name": "Daniel Rigby",
+        "character": "Vernon Dursley",
+        "profile_path": "/5pQdysKKzd9anFDvoxxHGLMJ5K5.jpg"
+      }
+    ],
+    "stills": [
+      "/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
+      "/inFspzANRcCuJ8TfWOCif6virVS.jpg",
+      "/73xNCNaMQNrLaOYozgSdfglqGxx.jpg",
+      "/4WrLddWsFsP0S7PjCb6HKVjuZTu.jpg",
+      "/joGSyLGuqP7TtYgLxu8Fe6gLLOv.jpg",
+      "/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg",
+      "/5Dyl2vj73s7S6NhIBtNbBLlZPmH.jpg",
+      "/lqezKRfI8g8Fnjn6N2g918HDFI6.jpg",
+      "/g0VmjKGMyipJSlPwlQvlLBvXTAQ.jpg",
+      "/8ETWSVaRiNGst4LUNZHiQ9J2bJV.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 284445,
+        "title": "章鱼哔的原罪",
+        "poster_path": "/5Dcm5adYCeL5MYUH21ojHuMEDfz.jpg",
+        "vote_average": 8.7
+      },
+      {
+        "tmdb_id": 284448,
+        "title": "公爵千金的家庭教师",
+        "poster_path": "/cXt1Hcg2oobVQpVfqHItXBK1I2n.jpg",
+        "vote_average": 6.1
+      },
+      {
+        "tmdb_id": 284494,
+        "title": "这世界有兽",
+        "poster_path": "",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 889,
+        "title": "交响诗篇",
+        "poster_path": "/fbdM3vtY29PkipKrBb6NuTw7VDt.jpg",
+        "vote_average": 7.43
+      },
+      {
+        "tmdb_id": 896,
+        "title": "遗失的世界",
+        "poster_path": "/iCpCsyJ1CYLQOp4y52ctrAco9oj.jpg",
+        "vote_average": 7.221
+      },
+      {
+        "tmdb_id": 902,
+        "title": "游戏王：怪兽之决斗",
+        "poster_path": "/ix9ujb6r96bumLESLBmqipXLMYw.jpg",
+        "vote_average": 8.255
+      },
+      {
+        "tmdb_id": 62104,
+        "title": "七大罪",
+        "poster_path": "/8CgrM1wNIowRfDIUOWpzdwW0vjY.jpg",
+        "vote_average": 8.4
+      },
+      {
+        "tmdb_id": 62110,
+        "title": "暗杀教室",
+        "poster_path": "/6YJCWhESeW4kLuyfQhJ0xpMfzRB.jpg",
+        "vote_average": 8.4
+      }
+    ]
   }
 }
