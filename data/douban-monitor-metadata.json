@@ -22211,5 +22211,254 @@
         "vote_average": 8.4
       }
     ]
+  },
+  "1294573": {
+    "tmdb_id": 22549,
+    "tmdb_type": "movie",
+    "original_title": "Το βλέμμα του Οδυσσέα",
+    "overview": "　　本片开始回顾了一战时第一部反映巴尔干半岛的默片，内容是描述纺织女工生活的场景。主人公（哈威·凯特尔 Harvey Keitel 饰）是个希腊裔美国人，在经历战争洗礼后，他怀着感慨的心情重归故里，寻找电影开始的地方。他跟同伴讲述着曾经在这里度过的岁月，怀旧而伤感。特别是看 到教徒手持火把游行的情景，勾起了他对残酷战争的回忆。最后，他决心逃离。大雪漫天，他要了辆出租车，并答应送一位老人回家乡看看。然而，满目疮痍的战争废墟，让老人无家可归。汽车在雪地里抛锚，他只能登上了列车继续前行。在萨拉热窝，他在电影馆馆长的陪同下，寻找那部默片未果，却和馆长的女儿一见钟情。他高调地进入社交圈，却发现这里已经被前苏联的文化浸染，到处吟唱着喀秋莎的旋律。他曾目睹列宁的雕像被卸开，内心涌动着复杂的感情……",
+    "genres": [
+      "剧情",
+      "历史",
+      "战争"
+    ],
+    "runtime": 176,
+    "release_date": "1995-10-12",
+    "backdrop_path": "/2CqkiCDXftfhTGMy3odCgTFkHP5.jpg",
+    "poster_path": "/yweuiVqvKzaRBCpCFcUsxIjf5af.jpg",
+    "countries": [
+      "Greece",
+      "France",
+      "Italy",
+      "Germany",
+      "United Kingdom",
+      "Albania"
+    ],
+    "director": "西奥·安哲罗普洛斯",
+    "cast": [
+      {
+        "name": "哈维·凯特尔",
+        "character": "A",
+        "profile_path": "/7P30hza1neYWW3r7rSQOC736K2Z.jpg"
+      },
+      {
+        "name": "厄兰·约瑟夫森",
+        "character": "Ivo Levy",
+        "profile_path": "/dopG1nAzyT23DMAPyPoUuwbZs4a.jpg"
+      },
+      {
+        "name": "Maia Morgenstern",
+        "character": "Ulysses' Wives",
+        "profile_path": "/jNjNb73ZlumGDrWfxrSGgVkgbfn.jpg"
+      },
+      {
+        "name": "萨纳西斯·韦戈斯",
+        "character": "Taxi Driver",
+        "profile_path": "/88eRxIHfsOGXFd44m0CSqr7DiEH.jpg"
+      },
+      {
+        "name": "Γιώργος Μιχαλακόπουλος",
+        "character": "Nikos",
+        "profile_path": "/xDr25P9Gj4JE3HrvwJnEeXoUfNp.jpg"
+      },
+      {
+        "name": "Ντόρα Βολανάκη",
+        "character": "Old Woman",
+        "profile_path": "/dejQ1Zo3StFNBABZitMmMXvJNkv.jpg"
+      },
+      {
+        "name": "Μάνια Παπαδημητρίου",
+        "character": "Mother",
+        "profile_path": "/j57w6vbbiGHJuopUI7KeuMY9IX.jpg"
+      },
+      {
+        "name": "Γιώργος Κώνστας",
+        "character": "Father",
+        "profile_path": "/ryhDF2SqQ1lnvI85oVnVHygUREY.jpg"
+      }
+    ],
+    "stills": [
+      "/2CqkiCDXftfhTGMy3odCgTFkHP5.jpg",
+      "/3cUQBs3uO7TuUuECpmj6XGCg6lY.jpg",
+      "/5hEdhiM3bk0P2jKFlIDYIFHFjCi.jpg",
+      "/4feGeTdj9MsNbCX99xKxoPOQDxf.jpg",
+      "/3oCmaADbIa1IpZtDPpfis0C1i7g.jpg",
+      "/bTzQyFHLzazeuLwDSYE4DZW8lVJ.jpg",
+      "/7T2SXQyj0tn9WJjO71Wu3HvB0BZ.jpg",
+      "/avOdoJcdkRosGwNvYY9Wlch00xw.jpg",
+      "/rs9X8yVgBjXVSFIyjBzXp4fyiJI.jpg",
+      "/9yubxOU2s37YMFeN9RKQuDzuQYB.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 383,
+        "title": "夜深沉，爱难吟",
+        "poster_path": "/gAtkeNjk054tEl3jCHtF1wOFCx1.jpg",
+        "vote_average": 6.073
+      },
+      {
+        "tmdb_id": 510,
+        "title": "飞越疯人院",
+        "poster_path": "/iAUJA80BI8nsvN8TgeZSzm4tIdc.jpg",
+        "vote_average": 8.401
+      },
+      {
+        "tmdb_id": 1402,
+        "title": "当幸福来敲门",
+        "poster_path": "/vxj2k0168d7K3pih7Aw6kqvvLcN.jpg",
+        "vote_average": 7.882
+      },
+      {
+        "tmdb_id": 687,
+        "title": "死囚漫步",
+        "poster_path": "/eShxyjhWoFl3BwsuEmVsr4nLaMZ.jpg",
+        "vote_average": 7.316
+      },
+      {
+        "tmdb_id": 649985,
+        "title": "Predestinado: Arigó e o Espírito do Dr. Fritz",
+        "poster_path": "/udQKSwULzhqCpytrg084pJXw996.jpg",
+        "vote_average": 7.1
+      },
+      {
+        "tmdb_id": 1887,
+        "title": "绝代艳后",
+        "poster_path": "/cGiqOwXguegR7jKJiflEStq7PUs.jpg",
+        "vote_average": 6.688
+      },
+      {
+        "tmdb_id": 2067,
+        "title": "火星任务",
+        "poster_path": "/11Ux4QT41Dg5Wh0OlSEp9UA1vLk.jpg",
+        "vote_average": 6.029
+      },
+      {
+        "tmdb_id": 1259540,
+        "title": "Jag har syndat",
+        "poster_path": "/jFSzaJyXoI4BM6wXWQ96vUAn2XZ.jpg",
+        "vote_average": 6.0
+      }
+    ]
+  },
+  "37344496": {
+    "tmdb_id": 81723,
+    "tmdb_type": "tv",
+    "original_title": "The Gilded Age",
+    "overview": "年轻的玛丽安·布鲁克从宾州乡下搬到纽约继承大量遗产的姑姑家，并不经意地被卷入了姑姑与富豪邻居的镀金时代社交争斗中。",
+    "genres": [
+      "剧情"
+    ],
+    "runtime": null,
+    "release_date": "2022-01-24",
+    "backdrop_path": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+    "poster_path": "/jvJ4d2KYNk7RH8zVcj4oiBTBtif.jpg",
+    "countries": [
+      "US"
+    ],
+    "director": "朱利安·费罗斯",
+    "cast": [
+      {
+        "name": "凯莉·库恩",
+        "character": "Bertha Russell",
+        "profile_path": "/vWChiHhXFjZVKC6HbACyyRFmdW4.jpg"
+      },
+      {
+        "name": "摩根·斯佩克特",
+        "character": "George Russell",
+        "profile_path": "/u34cIKa0DMqCJYZuWZwLUiM1n2v.jpg"
+      },
+      {
+        "name": "Louisa Jacobson",
+        "character": "Marian Brook",
+        "profile_path": "/7SM6mv5zuPr99prZ5jiFEidtW4T.jpg"
+      },
+      {
+        "name": "Denée Benton",
+        "character": "Peggy Scott",
+        "profile_path": "/5vqfeiGT5mSehk8ppOpY508WyVh.jpg"
+      },
+      {
+        "name": "Ben Ahlers",
+        "character": "Jack Trotter",
+        "profile_path": "/eI8XNPdtv4ksyjyL8ZVWd5Cmc7.jpg"
+      },
+      {
+        "name": "Ashlie Atkinson",
+        "character": "Mamie Fish",
+        "profile_path": "/hM5baaucl7UzeRozzTlTr4fPkw5.jpg"
+      },
+      {
+        "name": "Kelley Curran",
+        "character": "Enid Turner",
+        "profile_path": "/tzdcvoVJyh2p3UxheavYyw7bCV0.jpg"
+      },
+      {
+        "name": "泰莎·法蜜嘉",
+        "character": "Gladys Russell",
+        "profile_path": "/jMDY4rFh2SFINj0wzoX10Roye3n.jpg"
+      }
+    ],
+    "stills": [
+      "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "/jPcQlhoJ3LrOfKwCvGD58P8rC5b.jpg",
+      "/7vRkmTbiwVmVogvpl8fieAY22wX.jpg",
+      "/bRPyNJ69m8lr7Ufx5jdVrRpA2EG.jpg",
+      "/srKD87uP0PHHYngJAQQl47WP5HC.jpg",
+      "/o1JzYp0dZz5m48XaH8tjdnlp39o.jpg",
+      "/y1eSIJkLF7SgFrJ4iRGGso1K4k7.jpg",
+      "/ApnVcxhiGRsCnPGlBtp2HbQnG71.jpg",
+      "/bhUidYL44PxfCgXWH3O4s0HKtPd.jpg",
+      "/qk4zqZDecKV2t9w5mCKYnaHWNVd.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 4409,
+        "title": "傲慢与偏见",
+        "poster_path": "/xbR0TEI8t1C55lGiHNzbVeriz36.jpg",
+        "vote_average": 7.017
+      },
+      {
+        "tmdb_id": 4324,
+        "title": "Dr. Quinn, Medicine Woman",
+        "poster_path": "/rF32uo83bzezkEUQ8VGarbCJi32.jpg",
+        "vote_average": 7.606
+      },
+      {
+        "tmdb_id": 4344,
+        "title": "火线救援",
+        "poster_path": "/gnOwOb82chSJkQEZ9pd6jf2ZrEX.jpg",
+        "vote_average": 7.6
+      },
+      {
+        "tmdb_id": 4297,
+        "title": "私家侦探",
+        "poster_path": "/7nrKPxGJWYe5cacNN9AV9bVplNZ.jpg",
+        "vote_average": 7.2
+      },
+      {
+        "tmdb_id": 99807,
+        "title": "法国大革命之谜",
+        "poster_path": "/sZddGcX0qaVe2qdUz8kdaEbb4hC.jpg",
+        "vote_average": 6.71
+      },
+      {
+        "tmdb_id": 249972,
+        "title": "九重紫",
+        "poster_path": "/tp7teAry9XV4qtZysvK3Po4hFIu.jpg",
+        "vote_average": 7.514
+      },
+      {
+        "tmdb_id": 4412,
+        "title": "Love Monkey",
+        "poster_path": "/v7LxXX1mEK26dAJP15ASyUmIynb.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "tmdb_id": 4428,
+        "title": "The Irish R.M.",
+        "poster_path": "/lPJKG7nKb1imhhkSYFgePmile9w.jpg",
+        "vote_average": 5.8
+      }
+    ]
   }
 }
