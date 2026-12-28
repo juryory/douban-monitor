@@ -22460,5 +22460,78 @@
         "vote_average": 5.8
       }
     ]
+  },
+  "39004016": {
+    "tmdb_id": 344519,
+    "tmdb_type": "tv",
+    "original_title": "nova：新星",
+    "overview": "天才制作人周念捧红了闺蜜林瑶，却被设计夺走作品、推下站台。重生为少女沈栀后她亲自登台，与三个命运各异的女孩组团杀回娱乐圈，给大家带来超绝原创完整舞台呈现。舞台上争王冠，聚光灯外追凶手，同时还要应付娱乐圈的明枪暗箭。随着真相一步步揭开，她才发现，复仇并不是全部。",
+    "genres": [
+      "剧情",
+      "悬疑"
+    ],
+    "runtime": 3,
+    "release_date": "2026-10-25",
+    "backdrop_path": "/ceIM6RwinZRJe0SGSSl5m9QFDE3.jpg",
+    "poster_path": "/yUavLLsatITGbvsNMJjRW4EGGpO.jpg",
+    "countries": [
+      "CN"
+    ],
+    "director": "",
+    "cast": [],
+    "stills": [
+      "/ceIM6RwinZRJe0SGSSl5m9QFDE3.jpg",
+      "/ntxbIN8qTCWjZTNayZ8FK21bmv0.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 319936,
+        "title": "穿越兽世，神兽男仆助我成后",
+        "poster_path": "/xHcm5D2UStsBsS5H6E6RQF5P4d6.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 344425,
+        "title": "诸神黄昏",
+        "poster_path": "/ioVK6E4wO1hj15cr2mri5a8azLv.jpg",
+        "vote_average": 10.0
+      },
+      {
+        "tmdb_id": 213483,
+        "title": "Küçük Hanımefendi",
+        "poster_path": "/aqCXXcoMV8AuWIArdKF3bQkx8N5.jpg",
+        "vote_average": 6.3
+      },
+      {
+        "tmdb_id": 213487,
+        "title": "马路无理学园",
+        "poster_path": "/welzeT0riOWblIOjpXIkL24WqU3.jpg",
+        "vote_average": 7.0
+      },
+      {
+        "tmdb_id": 213497,
+        "title": "ファイブ",
+        "poster_path": "/rI6mwJK9mtmnAc8kkTav971fa2H.jpg",
+        "vote_average": 7.0
+      },
+      {
+        "tmdb_id": 213501,
+        "title": "Muži s plnou mocou",
+        "poster_path": "",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 129552,
+        "title": "暗夜情报员",
+        "poster_path": "/rlynV9kbfDPrPCTHlYadtdizxHb.jpg",
+        "vote_average": 7.669
+      },
+      {
+        "tmdb_id": 129561,
+        "title": "Barren",
+        "poster_path": "/7BM2vuAPzaGSsKMMS2yaBGTmmqh.jpg",
+        "vote_average": 0
+      }
+    ]
   }
 }
