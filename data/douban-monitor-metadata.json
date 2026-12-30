@@ -22533,5 +22533,85 @@
         "vote_average": 0
       }
     ]
+  },
+  "38382925": {
+    "tmdb_id": 339439,
+    "tmdb_type": "tv",
+    "original_title": "深夜食堂 6",
+    "overview": "改编自安倍夜郎的同名漫画。繁华街巷深处的深夜食堂时隔七年再次开门，老板与熟悉的常客们重聚，在一道道家常料理中，展开关于人生与人情的日常故事。",
+    "genres": [
+      "剧情"
+    ],
+    "runtime": null,
+    "release_date": "2026-10-21",
+    "backdrop_path": "/gjSzBHbV1qZPTvGYEnl5yxKTaZq.jpg",
+    "poster_path": "/huBx3EVuTG5lbol7QMHXXA4miiE.jpg",
+    "countries": [
+      "JP"
+    ],
+    "director": "",
+    "cast": [
+      {
+        "name": "小林薰",
+        "character": "",
+        "profile_path": "/pJSt6nRgcIsli0hw2aOCzc2l622.jpg"
+      }
+    ],
+    "stills": [
+      "/aMvcgsJO330VnoykFLOmEElAwRF.jpg",
+      "/gjSzBHbV1qZPTvGYEnl5yxKTaZq.jpg",
+      "/fQcvCzc1ftR401QeUjprgEFS9oN.jpg",
+      "/gkmRcgcQkoGELSoDTqV5bYMVjmy.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 90399,
+        "title": "野心",
+        "poster_path": "/yZR31jvMgGwG4i0Z6Jee2iRUHyI.jpg",
+        "vote_average": 7.143
+      },
+      {
+        "tmdb_id": 33155,
+        "title": "Offspring",
+        "poster_path": "/m0lZo55EY4Mxf5MdkYoVoIkOR8W.jpg",
+        "vote_average": 7.054
+      },
+      {
+        "tmdb_id": 5325,
+        "title": "军嫂们",
+        "poster_path": "/vycEpFfopE9M6AjCEubMOnrYSKm.jpg",
+        "vote_average": 7.5
+      },
+      {
+        "tmdb_id": 38242,
+        "title": "白色巨塔",
+        "poster_path": "/vocddjwTBE8NylY1Feq15WOf2NV.jpg",
+        "vote_average": 9.1
+      },
+      {
+        "tmdb_id": 100575,
+        "title": "残酷无情",
+        "poster_path": "/c2sBZga1A6cQnKfsDjSXddhmkad.jpg",
+        "vote_average": 8.4
+      },
+      {
+        "tmdb_id": 133908,
+        "title": "空中救护",
+        "poster_path": "/tOKUKERvfaOf7Dy2IAKT5HYYXJJ.jpg",
+        "vote_average": 6.7
+      },
+      {
+        "tmdb_id": 18335,
+        "title": "士兵突击",
+        "poster_path": "/7Swf81H73n9A5tt7pESwnYaDzZF.jpg",
+        "vote_average": 7.7
+      },
+      {
+        "tmdb_id": 107365,
+        "title": "贝莱尔",
+        "poster_path": "/j8tbXWXrL15RucA6H4khq87dEXa.jpg",
+        "vote_average": 7.6
+      }
+    ]
   }
 }
