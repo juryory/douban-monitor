@@ -22613,5 +22613,127 @@
         "vote_average": 7.6
       }
     ]
+  },
+  "37296243": {
+    "tmdb_id": 1457866,
+    "tmdb_type": "movie",
+    "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "overview": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
+    "genres": [
+      "喜剧",
+      "犯罪"
+    ],
+    "runtime": 143,
+    "release_date": "2026-11-24",
+    "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "poster_path": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+    "countries": [
+      "United States"
+    ],
+    "director": "大卫·芬奇",
+    "cast": [
+      {
+        "name": "布拉德·皮特",
+        "character": "Cliff Booth",
+        "profile_path": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg"
+      },
+      {
+        "name": "伊丽莎白·德比齐",
+        "character": "Karen Crosby",
+        "profile_path": "/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg"
+      },
+      {
+        "name": "斯科特·凯恩",
+        "character": "Charlie Peters",
+        "profile_path": "/5FTSlCoVeGIygE6Ikq5ExjHA3ZU.jpg"
+      },
+      {
+        "name": "叶海亚·阿卜杜勒-迈丁",
+        "character": "Hot Rod Harrison",
+        "profile_path": "/iyciE4Wgc07gQDvipd3gbZD01a1.jpg"
+      },
+      {
+        "name": "卡拉·古奇诺",
+        "character": "Toni Becka",
+        "profile_path": "/xKPwDM7wIxi9RghhTJRDWgbkz25.jpg"
+      },
+      {
+        "name": "彼得·韦勒",
+        "character": "Gus Booth",
+        "profile_path": "/ok3XJSPL1VFS2bYY2Y34V3qPbP6.jpg"
+      },
+      {
+        "name": "Matt Groove",
+        "character": "Eddie Verdusco",
+        "profile_path": "/hXRrRlaGVJoTZJhc91EgqaejO7X.jpg"
+      },
+      {
+        "name": "JB Tadena",
+        "character": "Fernando Verdusco",
+        "profile_path": "/s8lHuO8F75rWxI0RCS9wfb56mON.jpg"
+      }
+    ],
+    "stills": [
+      "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "/iBUJCLN4UqdhchG4N2NQDegwYoF.jpg",
+      "/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+      "/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
+      "/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
+      "/brgVazfXiyKvcgjpAbscZqoIFQj.jpg",
+      "/ucenozHdONo8WmaxlW6DQT1fDKY.jpg",
+      "/oxM791mjdkqXJfcW84MC3WwKW5S.jpg"
+    ],
+    "similar": [
+      {
+        "tmdb_id": 5,
+        "title": "四个房间",
+        "poster_path": "/eznrQyErtHMY5Z1s1amF9P70A0z.jpg",
+        "vote_average": 5.946
+      },
+      {
+        "tmdb_id": 13,
+        "title": "阿甘正传",
+        "poster_path": "/pplybKImR7LKzSVzRylK6Cl4dzm.jpg",
+        "vote_average": 8.46
+      },
+      {
+        "tmdb_id": 849984,
+        "title": "The Writer's Room",
+        "poster_path": "/dBz3oP8aOmyq2hCzON0nX5tmfWX.jpg",
+        "vote_average": 0
+      },
+      {
+        "tmdb_id": 1054221,
+        "title": "叛厨风暴",
+        "poster_path": "/sfAumYwU9NPE60S0JyYKY9bgUOM.jpg",
+        "vote_average": 6.33
+      },
+      {
+        "tmdb_id": 650524,
+        "title": "寻秦记",
+        "poster_path": "/qUy2mSNozvje7hkjM5AoTYob7RZ.jpg",
+        "vote_average": 6.0
+      },
+      {
+        "tmdb_id": 460398,
+        "title": "男子游泳部特别版：各就各位",
+        "poster_path": "/ySUF6262dIXxR1H83Yf6xtx197X.jpg",
+        "vote_average": 6.8
+      },
+      {
+        "tmdb_id": 460399,
+        "title": "剧场版 中二病也要谈恋爱！ -Take On Me-",
+        "poster_path": "/lYplRSvh5toARQUnEpbTm9IjTDZ.jpg",
+        "vote_average": 7.8
+      },
+      {
+        "tmdb_id": 1744198,
+        "title": "Attachment",
+        "poster_path": "/8E4K8wuMGI79OLXg4YQhKYCpqzi.jpg",
+        "vote_average": 0
+      }
+    ]
   }
 }
